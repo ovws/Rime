@@ -1,9 +1,12 @@
 var:
-  last_build_time: 1788836556
+  last_build_time: 1797597743
   option:
+    ascii_punct: false
     emoji: true
+    full_shape: false
     unicode_comment: false
   previously_selected_schema: moran
   schema_access_time:
-    moran: 1787976409
-    tigress: 1787970761
+    PY_c: 1791158485
+    moran: 1793268830
+    tigress: 1793261748
