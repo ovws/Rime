@@ -1,0 +1,4 @@
+# Hamster / Rime runtime output
+build/
+*.userdb/
+sync/

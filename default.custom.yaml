@@ -1,11 +1,8 @@
-customization:
-  distribution_code_name: Weasel
-  distribution_version: 0.17.4
-  generator: "Rime::SwitcherSettings"
-  modified_time: "Sat Jul 18 16:05:10 2026"
-  rime_version: 1.13.1
+# 个人方案菜单：仅保留魔然系列
 patch:
   schema_list:
-    - {schema: tigress}
     - {schema: moran}
-    - {schema: PY_c}
+    - {schema: moran_fixed}
+    - {schema: moran_sentence}
+    - {schema: moran_aux}
+    - {schema: tiger}

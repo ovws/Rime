@@ -1,7 +1,7 @@
 schema:
   schema_id: moran
   name: 魔然
-  version: "20260605"
+  version: "20261018"
   author:
     - 自然碼發明人：周志農
     - 方案製作：ksqsf
@@ -83,7 +83,7 @@ engine:
     - reverse_lookup_translator@reverse_zrlf
     - reverse_lookup_translator@reverse_bopomofo
     - table_translator@custom_phrase       # 自定義短語
-    - table_translator@english             # 英語混輸
+    - lua_translator@*moran_english*translator # 英語混輸
     #- table_translator@japanese_o          # 日語引導輸入
     #- table_translator@japanese            # 日語混輸
     - lua_translator@*moran_express_translator@with_reorder # 翻譯器
@@ -108,7 +108,8 @@ engine:
     - simplifier@pinyinhint
     - lua_filter@*moran_charset_comment_filter  # Unicode 區位提示
     - lua_filter@*moran_unicode_display_filter  # Unicode 編碼提示
-    - lua_filter@*moran_english_filter
+    - lua_filter@*moran_english*capitalizer_filter
+    - lua_filter@*moran_english*add_word_filter
     - uniquifier
 
 navigator:
@@ -170,6 +171,10 @@ english:
   encode_commit_history: false
   comment_format:
     - xform/.*//
+
+english_add_word:
+  dictionary: moran_english
+  enable_user_dict: false
 
 japanese:
   dictionary: moran_japanese
@@ -353,8 +358,8 @@ recognizer:
 recognizer_emoji:
   patterns:
     # CAVEAT: 排除 ^; 避免 ;d 無法自動上屏
-    # CAVEAT: ^o 只保留 ^ou 和 ^o$，避免反查被干擾
-    has_emoji: '(^[a-np-z][a-z/]*$)|(^[a-z]$)|(^ou[a-z/]*$)'
+    # CAVEAT: ^o 只保留 ^oo, ^ou 和 ^o$，避免反查被干擾
+    has_emoji: '(^[a-np-z][a-z/]*$)|^o$|(^o[ou][a-z/]*$)'
 
 recognizer_secondary:
   patterns:
@@ -483,6 +488,14 @@ moran:
   # 例：若設爲 1，則在輸入 2 碼時才產生整句輸出。
   # 默認爲：0
   disable_sentence_candidates_upto: 0
+
+  # 英語混輸相關設置
+  english:
+    # 新詞將攜帶 indicator 標記，上屏後會添加到用戶詞庫中。
+    add_word:
+      enable: true
+      indicator: "*"     # comment
+      trigger: "/add?"
 
 # 默認啓用語言模型
 __include: moran:/octagram/enable_for_sentence

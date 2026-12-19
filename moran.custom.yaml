@@ -1,16 +1,42 @@
-# 个人默认行为：官方简体包 + 常用提示功能
-# 繁体不会默认出现；需手动切换“简/繁”开关才会转换为繁体。
+# 魔然个人设置
+# 升级基础配置后只保留本文件中的 patch 覆盖项。
 patch:
-  # 表情候选
-  switches/@3/reset: 1
-  # 只保留简体与手动繁体转换两个选项；默认简体。
+  # 表情候选：默认关闭，避免插入候选前排；需要时用 Ctrl+Q 临时开启。
+  switches/@3/reset: 0
+  # 简繁选项：仅保留简体与手动繁体转换；默认简体。
   switches/@4/+:
     options: [std_s, std_s2t]
     states: [简, 繁]
     reset: 0
-  # 拆分显示
+  # 拆分提示：默认开启，显示自然码辅码拆分。
   switches/@7/reset: 1
-  # 拼音显示
-  switches/@8/reset: 1
+  # 拆分提示范围：多字候选每字只显示第一个拆分，避免联想词注释过长。
+  chaifen/opencc_config: moran_chaifen_compact.json
+  chaifen/tips: all
+  # 单字候选再显示该字全部拆分；多字候选继承上面的精简结果。
+  chaifen_full:
+    option_name: chaifen
+    opencc_config: moran_chaifen.json
+    tips: char
+    show_in_comment: true
+    comment_format:
+      - "xform/-/ /"
+      - "xform/〕〔/｜/"
+  engine/filters/@before 12: simplifier@chaifen_full
+  # 拼音提示：默认关闭；需要时用 Ctrl+. 临时开启。
+  switches/@8/reset: 0
+  # 读音提示范围：多字候选每字只显示第一个读音，避免联想词注释过长。
+  pinyinhint/opencc_config: moran_pinyinhint_compact.json
+  pinyinhint/tips: all
+  # 单字候选再显示该字全部读音；多字候选继承上面的精简结果。
+  pinyinhint_full:
+    option_name: pinyinhint
+    opencc_config: moran_pinyinhint.json
+    tips: char
+    show_in_comment: true
+    comment_format:
+      - "xform/-/ /"
+      - "xform/〕〔/｜/"
+  engine/filters/@before 14: simplifier@pinyinhint_full
   # 通用字符集仅显示简化字；切换“增广”仍是手动行为。
   moran/charset: simp
