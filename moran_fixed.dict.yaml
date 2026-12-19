@@ -4,7 +4,7 @@
 
 ---
 name: moran_fixed
-version: "20260831"
+version: "20261213"
 sort: by_weight
 columns:
   - text
@@ -106,7 +106,6 @@ AA制	aav
 阿布哈茲	abhz
 熬不出頭	abit
 按部就班	abjb
-阿波羅計劃	abjh
 安倍晉三	abjs
 阿波羅計劃	ablh
 愛別離苦	ablk
@@ -129,7 +128,6 @@ AC自動機	aczj
 愛答不理	adbl
 啊對對對	addd
 阿迪達斯	adds
-哀的美敦書	addu
 愛的供養	adgy
 艾迪霍爾	adhe
 按倒葫蘆浮起瓢	adhp
@@ -171,7 +169,6 @@ AC自動機	aczj
 阿爾及利亞	aejy
 阿爾卡特	aekt
 愛爾蘭島	aeld
-阿爾及利亞	aely
 阿爾泰山	aetu
 阿爾泰語系	aetx
 挨餓受凍	aeud
@@ -188,7 +185,6 @@ AC自動機	aczj
 安非他命	aftm
 安非他明	aftm
 安分守己	afuj
-安份守己	afuj
 按方抓藥	afvy
 安分知足	afvz
 案發現場	afxi
@@ -565,7 +561,6 @@ A股	agu
 岸邊	anbm
 安瓿	anbu
 按捺不住	anbv
-按耐不住	anbv
 懊惱不已	anby
 菴	anc
 菴	ancd
@@ -1106,6 +1101,7 @@ AVL樹	avlu
 哎喲，不錯哦	aybo
 奧運冠軍	aygj
 愛一個人	aygr
+阿月渾子	ayhz
 奧運健兒	ayje
 暗夜精靈	ayjl
 奧運精神	ayju
@@ -1530,7 +1526,6 @@ AVL樹	avlu
 並不支持	bbvi
 不便之處	bbvi
 八拜之交	bbvj
-八拜至交	bbvj
 憋不住了	bbvl
 繃不住了	bbvl
 蚌埠住了	bbvl
@@ -3061,6 +3056,7 @@ AVL樹	avlu
 筆談	bitj
 筆套	bitk
 補充體力	bitl
+必填	bitm
 畀	bitq
 筆筒	bits
 不成體統	bitt
@@ -3132,7 +3128,6 @@ AVL樹	avlu
 愊	bixf
 報仇雪恨	bixh
 慮	bixh
-報仇血恨	bixh
 鼻息	bixi
 辟	bixk
 避嫌	bixm
@@ -4306,7 +4301,6 @@ AVL樹	avlu
 白蘭	bllj
 篳路藍縷	blll
 白臉	bllm
-博麗靈夢	bllm
 白磷	blln
 敗落	bllo
 擺輪	bllp
@@ -6314,6 +6308,7 @@ B盤	bpj
 不知從何說起	bvcq
 不知從何時起	bvcq
 不知從什麼時候開始	bvcu
+不知從何時開始	bvcu
 本週詞雲	bvcy
 標準答案	bvda
 不知道怎麼辦	bvdb
@@ -6331,6 +6326,7 @@ B盤	bpj
 不知道了	bvdl
 不知道怎麼樣了	bvdl
 不知道爲什麼	bvdm
+不知道什麼	bvdm
 不知道呢	bvdn
 不知道捏	bvdn
 不知道能不能	bvdn
@@ -6364,6 +6360,7 @@ B盤	bpj
 不知好壞	bvhh
 不知何處	bvhi
 不着痕跡	bvhj
+不知何時起	bvhq
 別裝糊塗	bvht
 不知何時	bvhu
 不知火舞	bvhw
@@ -6440,7 +6437,6 @@ Bilibili	bvj
 不知死活	bvsh
 不知什麼時候	bvsh
 不着四六	bvsl
-不知道什麼	bvsm
 不知所以然	bvsr
 不知所終	bvsv
 不知所謂	bvsw
@@ -7138,7 +7134,6 @@ Bilibili	bvj
 並擊	byji
 便衣警察	byji
 奔逸絕塵	byji
-併集	byji
 半夜雞叫	byjj
 八一建軍節	byjj
 瀕於絕境	byjj
@@ -7410,7 +7405,6 @@ Bilibili	bvj
 不亦說乎	byyh
 兵役	byyi
 表演藝術家	byyj
-不一樣了	byyl
 不遺餘力	byyl
 病因	byyn
 病源	byyr
@@ -11055,7 +11049,6 @@ C盤	cpj
 凋謝	dcxx
 調性	dcxy
 大材小用	dcxy
-大才小用	dcxy
 調	dcy
 掉牙	dcya
 調研	dcyj
@@ -11575,6 +11568,7 @@ C盤	cpj
 道法自然	dfzr
 毒副作用	dfzy
 等	dg
+大概	dg
 定國安邦	dgab
 登岸	dgan
 多個版本	dgbb
@@ -11806,7 +11800,6 @@ C盤	cpj
 燈座	dgzo
 打個暫停	dgzt
 打躬作揖	dgzy
-打恭作揖	dgzy
 當	dh
 檔案	dhan
 宕	dhb
@@ -13337,7 +13330,6 @@ C盤	cpj
 駘	dlm
 代碼	dlma
 頂禮膜拜	dlmb
-頂禮模拜	dlmb
 岱廟	dlmc
 帶來麻煩	dlmf
 呆萌	dlmg
@@ -14479,7 +14471,6 @@ D盤	dpj
 當然明白	drmb
 墮入魔道	drmd
 呆若木雞	drmj
-呆如木雞	drmj
 斷面	drmm
 端木	drmu
 單人模式	drmu
@@ -16294,8 +16285,8 @@ D盤	dpj
 定時	dyui
 定勢	dyui
 第一時間	dyuj
-第一書記	dyuj
 第一視角	dyuj
+第一書記	dyuj
 盯梢	dyuk
 第一手材料	dyul
 第一生產力	dyul
@@ -16864,14 +16855,12 @@ D盤	dpj
 二級域名	ejym
 而況	ek
 而來	el
-二〇二	ele
 二輪複習	elfx
 惡劣環境	elhj
 二連浩特	elht
 二硫化硒	elhx
 鄂倫春族	eliz
 二連擊破	eljp
-二〇〇	ell
 二力平衡	elph
 餓狼撲食	elpu
 惡龍咆哮	elpx
@@ -16890,7 +16879,6 @@ D盤	dpj
 而立之年	elvn
 二龍戲鳳	elxf
 二龍戲珠	elxv
-二〇一	ely
 耳聾眼花	elyh
 本來已經	elyj
 二零一零	elyl
@@ -17055,7 +17043,6 @@ E盤	epj
 耳輪	erlp
 二流	erlq
 耳聾	erls
-二〇	erly
 二類	erlz
 駬	erm
 二碼	erma
@@ -17107,6 +17094,7 @@ E盤	epj
 二人世界	eruj
 耳順	erup
 耳熟	eruu
+啞然失笑	erux
 二者	erve
 耳針	ervf
 二戰	ervj
@@ -18092,7 +18080,6 @@ E盤	epj
 非負整數	ffvu
 方方正正	ffvv
 非分之想	ffvx
-非份之想	ffvx
 肺腑之言	ffvy
 玢	ffw
 發放完畢	ffwb
@@ -18686,7 +18673,7 @@ E盤	epj
 方磚	fhvr
 房主	fhvu
 符號執行	fhvx
-方	fhw
+放	fhw
 風鬟霧鬢	fhwb
 發揮穩定	fhwd
 訪問	fhwf
@@ -19464,6 +19451,7 @@ E盤	epj
 風流儒雅	flry
 法律訴訟	flss
 富麗堂皇	flth
+分類討論	fltl
 法律條例	fltl
 風流倜儻	fltt
 犯了天條	fltt
@@ -19614,7 +19602,6 @@ E盤	epj
 婦女權益	fnqy
 婦女團體	fntt
 分內之事	fnvu
-份內之事	fnvu
 婦女之友	fnvy
 婦女衛生	fnwu
 非那雄胺	fnxa
@@ -19708,7 +19695,9 @@ F盤	fpj
 夫妻肺片	fqfp
 分期分批	fqfp
 番茄工作法	fqgf
+夫妻共同財產	fqgi
 夫妻感情	fqgq
+夫妻共同債務	fqgv
 夫妻關係	fqgx
 發起話題	fqht
 負屈含冤	fqhy
@@ -20119,6 +20108,8 @@ F盤	fpj
 鍑	fujf
 鈇	fujf
 伏擊	fuji
+腹肌	fuji
+父級	fuji
 丰神俊朗	fujl
 福建	fujm
 附件	fujm
@@ -20602,7 +20593,6 @@ F盤	fpj
 仿真系統	fvxt
 繁殖係數	fvxu
 附贅懸疣	fvxy
-附贅懸肬	fvxy
 付諸於行動	fvyd
 付之一炬	fvyj
 瘋痔瘀瘩癆	fvyl
@@ -20899,7 +20889,6 @@ F盤	fpj
 風雨大作	fydz
 風雲二號	fyeh
 蜂擁而來	fyel
-蜂湧而來	fyel
 拂衣而去	fyeq
 蜂擁而入	fyer
 蜂擁而上	fyeu
@@ -21443,10 +21432,10 @@ F盤	fpj
 各奔東西	gbdx
 根本的原因	gbdy
 棍棒底下出孝子	gbdz
-拘	gbf
+搆	gbf
 個百分點	gbfd
-搆	gbfg
 購房	gbfh
+拘	gbfj
 狗吠	gbfz
 概不負責	gbfz
 勾	gbg
@@ -23657,6 +23646,8 @@ F盤	fpj
 高臺	gktl
 公開透明	gktm
 搞通	gkts
+高通	gkts
+隔空投送	gkts
 顧客投訴	gkts
 高空跳傘	gkts
 高徒	gktu
@@ -23676,6 +23667,8 @@ F盤	fpj
 高考試題	gkut
 高數	gkuu
 港口設施	gkuu
+高刷	gkuw
+搞耍	gkuw
 篙	gkv
 公開招標	gkvb
 告狀	gkvd
@@ -23818,12 +23811,12 @@ F盤	fpj
 鈣	glj
 古靈精怪	gljg
 管理機構	gljg
+過了幾個時辰	glji
 過了幾個世紀	gljj
 改建	gljm
 過了幾秒	gljm
 改進	gljn
 過了幾年	gljn
-過了幾個時辰	gljo
 改卷	gljr
 過了幾日	gljr
 過了幾天	gljt
@@ -23985,7 +23978,6 @@ F盤	fpj
 顧命大臣	gmdi
 關門大吉	gmdj
 革命道路	gmdl
-古明地戀	gmdl
 國民黨反動派	gmdp
 國美電器	gmdq
 國民黨人	gmdr
@@ -25210,6 +25202,7 @@ G盤	gpj
 關停並轉	gtbv
 顧頭不顧尾	gtbw
 感嘆不已	gtby
+共同財產	gtci
 共同參與	gtcy
 感天動地	gtdd
 高頭大馬	gtdm
@@ -25295,6 +25288,7 @@ G盤	gpj
 鋼鐵直男	gtvn
 鋼鐵直女	gtvn
 寡頭政治	gtvv
+共同債務	gtvw
 各條戰線	gtvx
 個體主義	gtvy
 共同維護	gtwh
@@ -25703,6 +25697,7 @@ G盤	gpj
 鼓足	guzu
 該是怎樣就怎樣	guzy
 貴	gv
+各種	gv
 归	gva
 共築愛巢	gvai
 歸案	gvan
@@ -27538,6 +27533,7 @@ G盤	gpj
 黃癬	hdxr
 憨豆先生	hdxu
 獲得性免疫缺陷綜合徵	hdxv
+旱地行舟	hdxv
 很大希望	hdxw
 獲得學位	hdxw
 怳	hdxx
@@ -27661,6 +27657,7 @@ G盤	gpj
 敆	hehy
 赫	hei
 喝茶	heia
+核查	heia
 何愁	heib
 河牀	heid
 合成	heig
@@ -27768,6 +27765,7 @@ G盤	gpj
 和尚	heuh
 合適	heui
 何時	heui
+核實	heui
 和善	heuj
 黑惡勢力	heul
 和順	heup
@@ -28407,7 +28405,6 @@ H股	hgu
 好好珍惜	hhvx
 淮海戰役	hhvy
 何患無辭	hhwc
-何患無詞	hhwc
 揮霍無度	hhwd
 後悔無及	hhwj
 浩瀚無際	hhwj
@@ -31631,8 +31628,8 @@ H盤	hpj
 划船	hwir
 畫出	hwiu
 行伍出身	hwiu
-和往常一樣	hwiy
 毫無誠意	hwiy
+和往常一樣	hwiy
 海外赤子	hwiz
 鏵	hwj
 花椒	hwjc
@@ -35351,6 +35348,7 @@ H盤	hpj
 長篇大論	ipdl
 蠢動	ipds
 純度	ipdu
+IP地址	ipdv
 春分	ipff
 春風	ipfg
 產品分類	ipfl
@@ -36966,7 +36964,6 @@ I盤	ipj
 徹夜長談	iyit
 創業垂統	iyit
 懲一儆百	iyjb
-懲一警百	iyjb
 產業結構	iyjg
 茶餘酒後	iyjh
 抽樣檢查	iyji
@@ -37245,7 +37242,6 @@ I盤	ipj
 基本農田	jbnt
 肩不能挑	jbnt
 劍拔弩張	jbnv
-箭拔弩張	jbnv
 奇變偶不變	jbob
 拒不配合	jbph
 極不平衡	jbph
@@ -37945,7 +37941,7 @@ I盤	ipj
 尖端科學	jdkx
 簡單可行	jdkx
 絕對可以	jdky
-漿料	jdlc
+醬料	jdlc
 加大力度	jdld
 絕對零度	jdld
 經典老番	jdlf
@@ -39130,6 +39126,7 @@ I盤	ipj
 接觸生活	jiuh
 即使	jiui
 及時	jiui
+即食	jiui
 飢	jiuj
 磯	jiuj
 嵴	jiuj
@@ -41305,8 +41302,8 @@ JK制服	jkvf
 捲	jr
 見人矮三分	jraf
 眷愛	jrai
-兼容并包	jrbb
 堅韌不拔	jrbb
+兼容并包	jrbb
 堅忍不拔	jrbb
 卷標	jrbc
 精銳部隊	jrbd
@@ -41317,7 +41314,7 @@ JK制服	jkvf
 迥然不同	jrbt
 積弱不振	jrbv
 井然不紊	jrbw
-兼容幷蓄	jrbx
+兼容并蓄	jrbx
 菤	jrc
 卷次	jrci
 蔨	jrcq
@@ -42074,7 +42071,7 @@ JK制服	jkvf
 精神不振	jubv
 技術爆炸	jubv
 建設部部長	jubv
-兼收幷蓄	jubx
+兼收并蓄	jubx
 舉兵	juby
 精神病院	juby
 具備	jubz
@@ -42238,7 +42235,7 @@ JK制服	jkvf
 建設成爲	juiw
 技術創新	juix
 積水成淵	juiy
-鉅	juj
+鋸	juj
 聚焦	jujc
 巨匠	jujd
 軍事基地	jujd
@@ -42254,8 +42251,8 @@ JK制服	jkvf
 精神境界	jujj
 鉅	jujj
 鋦	jujj
-鋸	jujj
 鐻	jujj
+鋸	jujj
 技術交流	jujl
 舉薦	jujm
 盡善盡美	jujm
@@ -44006,7 +44003,6 @@ JK制服	jkvf
 靖	jyl
 精料	jylc
 將遇良才	jylc
-將遇良材	jylc
 精良	jyld
 靜樂	jyle
 勁	jylg
@@ -44901,6 +44897,7 @@ JK制服	jkvf
 可	kedk
 客店	kedm
 刻度	kedu
+可讀	kedu
 客隊	kedv
 克	kee
 搕	kef
@@ -45082,6 +45079,7 @@ JK制服	jkvf
 頦	keyh
 可以	keyi
 刻意	keyi
+可疑	keyi
 科研	keyj
 可要	keyk
 刻印	keyn
@@ -46087,7 +46085,6 @@ JK制服	jkvf
 亢龍有悔	klyh
 開眼	klyj
 開演	klyj
-開藥	klyk
 開藥	klyk
 看了又看	klyk
 開印	klyn
@@ -47212,7 +47209,6 @@ JK制服	jkvf
 開心的笑	kxdx
 凱旋而歸	kxeg
 可想而知	kxev
-可想而之	kxev
 可行方案	kxfa
 科學方法	kxff
 科學發展觀	kxfg
@@ -47231,6 +47227,7 @@ JK制服	jkvf
 科學幻想小說	kxhu
 科學幻想	kxhx
 科學成果	kxig
+科學計數法	kxjf
 開心就好	kxjh
 苦心積慮	kxjl
 空虛寂寞冷	kxjl
@@ -48281,6 +48278,7 @@ JK制服	jkvf
 浪得虛名	ldxm
 良心	ldxn
 來電顯示	ldxu
+陸地行舟	ldxv
 兩下	ldxw
 涼鞋	ldxx
 良性	ldxy
@@ -49197,7 +49195,6 @@ JK制服	jkvf
 另據報道	ljbd
 藍本	ljbf
 屢教不改	ljbg
-累教不改	ljbg
 邏輯閉環	ljbh
 臨近不惑	ljbh
 路見不平一聲吼	ljbh
@@ -49210,7 +49207,6 @@ JK制服	jkvf
 濫捕	ljbu
 屢禁不止	ljbv
 屢見不鮮	ljbx
-累見不鮮	ljbx
 蘭	ljc
 路經此地	ljcd
 蘭草	ljck
@@ -49589,6 +49585,8 @@ JK制服	jkvf
 狫	lkq
 老氣	lkqi
 撈錢	lkqm
+老千	lkqm
+老錢	lkqm
 老親	lkqn
 老拳	lkqr
 撈取	lkqu
@@ -50463,6 +50461,7 @@ JK制服	jkvf
 裸麥	loml
 落寞	lomo
 落幕	lomu
+螺母	lomu
 洛美	lomz
 犖	lon
 鵅	long
@@ -51588,8 +51587,8 @@ JK制服	jkvf
 錄	luj
 鹿角	lujc
 廬江	lujd
-歷史階段	lujd
 老實交代	lujd
+歷史階段	lujd
 零售價格	lujg
 連聲叫好	lujh
 路基	luji
@@ -51863,7 +51862,7 @@ JK制服	jkvf
 來者不善，善者不來	lvbl
 濾波	lvbo
 戀棧不去	lvbq
-率部	lvbu
+呂布	lvbu
 來者不善	lvbu
 率兵	lvby
 來之不易	lvby
@@ -53250,6 +53249,8 @@ JK制服	jkvf
 每次	mc
 秒錶	mcbc
 妙筆	mcbi
+描邊	mcbm
+秒變	mcbm
 苗	mcc
 藐	mcce
 沒猜錯的話	mcch
@@ -53441,7 +53442,6 @@ JK制服	jkvf
 目的在於	mdzy
 麼	me
 祕而不宣	mebx
-密而不宣	mebx
 馬爾代夫	medf
 摩爾定律	medl
 摩爾多瓦	medw
@@ -54607,6 +54607,7 @@ JK制服	jkvf
 貿易	mkyi
 毛衣	mkyi
 冒煙	mkyj
+貓眼	mkyj
 貓腰	mkyk
 目空一切	mkyq
 冒用	mkys
@@ -57426,6 +57427,7 @@ JK制服	jkvf
 納彩	nacl
 蒘	nacu
 納粹	nacv
+哪點	nad
 拿掉	nadc
 鈉燈	nadg
 拿到	nadk
@@ -57502,6 +57504,7 @@ JK制服	jkvf
 那艘	nasb
 那廝	nasi
 哪所	naso
+哪天	nat
 那條	natc
 那套	natk
 那臺	natl
@@ -64956,7 +64959,6 @@ P站	pvj
 情景模擬	qjmn
 情景模式	qjmu
 千金買笑	qjmx
-千斤買笑	qjmx
 勸君莫惜金縷衣	qjmy
 強姦民意	qjmy
 千金難買心頭好	qjnh
@@ -65025,7 +65027,6 @@ P站	pvj
 齊集於此	qjyc
 千軍易得	qjyd
 千鈞一髮	qjyf
-千斤一發	qjyf
 取精用弘	qjyh
 千金一刻	qjyk
 千金一諾	qjyn
@@ -65576,6 +65577,8 @@ P站	pvj
 啓蒙主義	qmvy
 瓩	qmw
 千瓦	qmwa
+前文	qmwf
+千問	qmwf
 前往	qmwh
 千門萬戶	qmwh
 虔	qmwh
@@ -66763,7 +66766,6 @@ P站	pvj
 缺門	qtmf
 闋	qtmg
 窮途末路	qtml
-窮途末錄	qtml
 前途渺茫	qtmm
 榷	qtmv
 棤	qtmx
@@ -68337,7 +68339,6 @@ P站	pvj
 鑐	rbj
 肉醬	rbjd
 弱不禁風	rbjf
-弱不經風	rbjf
 肉雞	rbji
 日本進口	rbjk
 厹	rbjs
@@ -68450,7 +68451,6 @@ P站	pvj
 人不走時	rbzu
 如此	rc
 人才輩出	rcbi
-人材輩出	rcbi
 如此燦爛	rccl
 如此才能	rccn
 人才檔案	rcda
@@ -68975,6 +68975,7 @@ P站	pvj
 人格尊嚴	rgzy
 讓	rh
 然後	rh
+如何	rh
 任何辦法	rhbf
 任何變化	rhbh
 攘臂	rhbi
@@ -69542,6 +69543,7 @@ P站	pvj
 人民軍隊	rmjd
 人民解放	rmjf
 人民警察	rmji
+入門教程	rmji
 人民解放軍	rmjj
 容貌焦慮	rmjl
 人民教師	rmju
@@ -69919,7 +69921,6 @@ P站	pvj
 人人爲我，我爲人人	rrwr
 人人爲我	rrww
 任人唯賢	rrwx
-任人爲賢	rrwx
 惹人喜愛	rrxa
 熱入心包	rrxb
 讓人笑話	rrxh
@@ -70850,7 +70851,6 @@ P站	pvj
 日益嚴重	ryyv
 人要衣裝	ryyv
 人云亦云	ryyy
-人云也雲	ryyy
 日益月滋	ryyz
 日益增多	ryzd
 如有再犯	ryzf
@@ -72229,8 +72229,8 @@ P站	pvj
 森羅萬象	slwx
 斯洛文尼亞	slwy
 思	slx
+塞來昔布	slxb
 塑料兄弟	slxd
-塞來昔布	slxf
 斯拉雪麥格	slxg
 蘇聯笑話	slxh
 聳了下肩	slxj
@@ -82673,7 +82673,6 @@ T恤衫	txuj
 曬場	ulih
 十里長亭	ulit
 順理成章	uliv
-十六進制	ulj
 上來就是	ulje
 生理健康	uljk
 勝利結算	uljs
@@ -82865,7 +82864,6 @@ T恤衫	txuj
 睡眠療法	umlf
 睡夢羅漢	umlh
 聲名狼藉	umlj
-聲名狼籍	umlj
 聖馬力諾	umln
 神祕老人	umlr
 沙漠駱駝	umlt
@@ -83585,7 +83583,6 @@ U盤	upj
 栓子	urzi
 受人尊敬	urzj
 山人自有妙計	urzj
-人生自古誰無死	urzs
 事實	us
 是啥	us
 誓死不從	usbc
@@ -83635,6 +83632,7 @@ U盤	upj
 是什麼啊	usma
 慎思明辨	usmb
 是什麼呢	usmn
+是什麼意思	usms
 深色模式	usmu
 生死難料	usnl
 勢所難免	usnm
@@ -83666,8 +83664,8 @@ U盤	upj
 生死相隨	usxs
 生死線上	usxu
 生死相許	usxx
-食色性也	usxy
 生死相依	usxy
+食色性也	usxy
 神色一黯	usya
 生死一搏	usyb
 生死予奪	usyd
@@ -84792,6 +84790,8 @@ U盤	upj
 上無片瓦	uwpw
 商務培訓	uwpx
 刷屏	uwpy
+刷漆	uwqi
+耍起	uwqi
 史無前例	uwql
 耍錢	uwqm
 捨我其誰	uwqu
@@ -84812,7 +84812,6 @@ U盤	upj
 室外天線	uwtx
 食物特寫	uwtx
 世外桃源	uwty
-世外桃園	uwty
 事務	uwu
 身外身法	uwuf
 市委書記	uwuj
@@ -85046,7 +85045,6 @@ U盤	upj
 雙向選擇	uxxz
 耍心眼兒	uxye
 水性楊花	uxyh
-水性揚花	uxyh
 稍遜一籌	uxyi
 傷心欲絕	uxyj
 升學壓力	uxyl
@@ -85367,7 +85365,6 @@ U盤	upj
 事有蹊蹺	uyxq
 上一星期	uyxq
 睡眼惺忪	uyxs
-睡眼惺鬆	uyxs
 商業系統	uyxt
 摔下	uyxw
 商業行爲	uyxw
@@ -86278,7 +86275,7 @@ U盤	upj
 值得珍惜	vdvx
 中等專科學校	vdvx
 值得注意	vdvy
-直到我的膝蓋中了一箭	vdwj
+裝完	vdwj
 賺點外快	vdwk
 值得我們	vdwm
 制度文明	vdwm
@@ -86511,7 +86508,6 @@ U盤	upj
 遮掩	veyj
 折腰	veyk
 震耳欲聾	veyl
-振耳欲聾	veyl
 讋	veyl
 遮蔭	veyn
 遮	vez
@@ -87108,7 +87104,6 @@ U盤	upj
 徵收	vgub
 這個時代	vgud
 中國少年先鋒隊	vgud
-中國剩餘定理	vgud
 政審	vguf
 爭勝	vgug
 這個時候	vguh
@@ -87119,6 +87114,7 @@ U盤	upj
 震古爍今	vguj
 找個時間	vguj
 轉過身來	vgul
+中國剩餘定理	vgul
 這個是嗎	vgum
 正朔	vguo
 這個事情	vguq
@@ -88157,7 +88153,6 @@ U盤	upj
 站	vjl
 蘸料	vjlc
 直截了當	vjld
-直接了當	vjld
 佔了	vjle
 展廊	vjlh
 站立	vjli
@@ -88174,6 +88169,7 @@ U盤	upj
 煮酒論英雄	vjlx
 佔領	vjly
 棧	vjm
+盞	vjm
 戰馬	vjma
 氈	vjmd
 栴	vjmd
@@ -88183,8 +88179,9 @@ U盤	upj
 證件名稱	vjmi
 驏	vjmi
 欃	vjmi
-盞	vjmj
+佔滿	vjmj
 沾滿	vjmj
+盞	vjmj
 展賣	vjml
 招軍買馬	vjmm
 粘膜	vjmo
@@ -88630,7 +88627,6 @@ U盤	upj
 種類繁多	vlfd
 齋飯	vlfj
 振聾發聵	vlfk
-震聾發聵	vlfk
 窄幅	vlfu
 擿	vlfu
 戰略方針	vlfv
@@ -88714,7 +88710,6 @@ U盤	upj
 整理素材	vlsc
 齋堂	vlth
 嶄露頭角	vltj
-展露頭角	vltj
 指了條明路	vltl
 逐鹿天下	vltx
 真龍天子	vltz
@@ -89196,7 +89191,7 @@ U盤	upj
 準則	vpze
 真皮組織	vpzv
 之前	vq
-正确	vq
+正確	vq
 追求愛情	vqaq
 正確安裝	vqav
 知情不報	vqbb
@@ -89946,6 +89941,7 @@ U盤	upj
 偵探小說	vtxu
 這天下午	vtxw
 中體西用	vtxy
+只聽	vty
 專題研究	vtyj
 專題研討	vtyt
 整體優勢	vtyu
@@ -90261,6 +90257,7 @@ U盤	upj
 豬排	vupl
 主頻	vupn
 主僕	vupu
+猪	vuq
 竹橋	vuqc
 舟山羣島	vuqd
 中沙羣島	vuqd
@@ -90545,7 +90542,6 @@ U盤	upj
 扺掌而談	vvet
 折衷方案	vvfa
 輾轉反側	vvfc
-展轉反側	vvfc
 揣	vvfe
 這種方法	vvff
 追風	vvfg
@@ -90910,7 +90906,6 @@ U盤	upj
 張王李趙	vwlv
 檛	vwm
 真僞莫辨	vwmb
-真僞莫辯	vwmb
 轉彎抹角	vwmj
 掌握命運	vwmy
 真僞難辨	vwnb
@@ -90990,6 +90985,7 @@ U盤	upj
 窒息孢子	vxbz
 真相纔是快刀	vxcd
 錐心刺骨	vxcg
+只想	vxd
 真相大白	vxdb
 鑄下大錯	vxdc
 中心地帶	vxdd
@@ -91093,6 +91089,7 @@ U盤	upj
 這下聽懂了	vxtl
 中興通訊	vxtx
 中學同學	vxtx
+只需	vxu
 中學時代	vxud
 這些時候	vxuh
 珍惜時間	vxuj
@@ -91961,6 +91958,7 @@ U盤	upj
 無敵艦隊	wdjd
 爲的就是	wdje
 溫帶季風	wdjf
+圍道積分	wdjf
 萬道金光	wdjg
 五毒俱全	wdjq
 玩的就是心跳	wdjt
@@ -92042,6 +92040,7 @@ U盤	upj
 我的想法	wdxf
 萬道霞光	wdxg
 我的膝蓋	wdxg
+我的膝蓋中了一箭	wdxj
 味道鮮美	wdxm
 無定形碳	wdxt
 爲點小事	wdxu
@@ -95290,7 +95289,6 @@ WiFi	wifi
 爲之一震	wvyv
 萬衆一心	wvyx
 爲之一新	wvyx
-宛轉悠揚	wvyy
 婉轉悠揚	wvyy
 未之有也	wvyy
 聞者足戒	wvzj
@@ -95421,10 +95419,10 @@ WiFi	wifi
 五味雜陳	wwzi
 勿忘在莒	wwzj
 嗡嗡作響	wwzx
-危險	wx
+微信	wx
 微笑	wx
 微小	wx
-微信	wx
+危險	wx
 外興安嶺	wxal
 吳下阿蒙	wxam
 我想不到	wxbd
@@ -95614,7 +95612,6 @@ WiFi	wifi
 溫馨一刻	wxyk
 衛星雲圖	wxyt
 文學藝術	wxyu
-文心一言	wxyy
 微信語音	wxyy
 五項原則	wxyz
 無形資產	wxzi
@@ -98191,7 +98188,6 @@ WiFi	wifi
 屣	xiuv
 洗刷	xiuw
 心馳神往	xiuw
-心弛神往	xiuw
 硒	xiux
 禧	xiux
 矽	xiux
@@ -100054,6 +100050,7 @@ WiFi	wifi
 喧騰	xrtg
 選題	xrti
 陷入痛苦	xrtk
+選填	xrtm
 喧天	xrtm
 信任投票	xrtp
 宣統	xrts
@@ -100105,6 +100102,7 @@ WiFi	wifi
 血肉相連	xrxl
 懸心	xrxn
 選修	xrxq
+選秀	xrxq
 玄學	xrxt
 玄虛	xrxu
 笑容消失	xrxu
@@ -100579,6 +100577,7 @@ WiFi	wifi
 需	xu
 小時	xu
 刑事案件	xuaj
+心生愛慕	xuam
 現實	xub
 心神不安	xuba
 學術不端	xubd
@@ -100597,8 +100596,8 @@ WiFi	wifi
 欣賞不來	xubl
 顯示不了	xubl
 續編	xubm
-西雙版納	xubn
 心神不寧	xubn
+西雙版納	xubn
 消受不起	xubq
 形勢比人強	xubq
 新手保護期	xubq
@@ -101648,7 +101647,6 @@ WiFi	wifi
 信息公開	xxgk
 信息管理	xxgl
 形銷骨立	xxgl
-形削骨立	xxgl
 謝謝光臨	xxgl
 洗心革面	xxgm
 寫過	xxgo
@@ -101733,8 +101731,8 @@ WiFi	wifi
 攜眷	xxjr
 雄性激素	xxjs
 謝絕	xxjt
-信息技術	xxju
 小心謹慎	xxju
+信息技術	xxju
 相形見拙	xxjv
 協警	xxjy
 小學教育	xxjy
@@ -102345,6 +102343,7 @@ WiFi	wifi
 血液透析	xytx
 型	xytx
 刑庭	xyty
+眩暈癱坐	xytz
 滎	xyu
 下意識的	xyud
 下意識地	xyud
@@ -102354,6 +102353,8 @@ WiFi	wifi
 校園生活	xyuh
 形式	xyui
 形勢	xyui
+行駛	xyui
+行事	xyui
 行善	xyuj
 享譽世界	xyuj
 虛盈實虧	xyuk
@@ -102825,8 +102826,8 @@ WiFi	wifi
 也不代表	ybdb
 一筆訂單	ybdd
 迎賓大道	ybdd
-又得	ybde
 有的	ybde
+又得	ybde
 油燈	ybdg
 優等	ybdg
 一筆帶過	ybdg
@@ -102862,6 +102863,7 @@ WiFi	wifi
 沋	ybdy
 瀀	ybdy
 褎	ybdy
+又得	ybdz
 郵	ybe
 掩鼻而過	ybeg
 言不二價	ybej
@@ -103041,8 +103043,8 @@ WiFi	wifi
 游龍	ybls
 一包辣條	yblt
 右路	yblu
-一不留神	yblu
 一般來說	yblu
+一不留神	yblu
 憂慮	yblv
 眼波流轉	yblv
 也不例外	yblw
@@ -103342,6 +103344,7 @@ WiFi	wifi
 遊子	ybzi
 逌	ybzk
 悠哉	ybzl
+幼崽	ybzl
 也不怎麼	ybzm
 一部作品	ybzp
 遊蹤	ybzs
@@ -104377,7 +104380,6 @@ WiFi	wifi
 一個民族	ygmz
 一股腦地	ygnd
 一股腦兒	ygne
-一古腦兒	ygne
 勇敢牛牛	ygnn
 勇敢牛牛，不怕困難	ygnn
 英國女王	ygnw
@@ -107247,7 +107249,6 @@ WiFi	wifi
 蟫	ynit
 引出	yniu
 陰囊潮溼	yniu
-遇難成祥	ynix
 遇難呈祥	ynix
 螾	yniy
 銀	ynj
@@ -107806,7 +107807,6 @@ WiFi	wifi
 一搶而空	yqek
 緣淺福薄	yqfb
 意氣風發	yqff
-義氣風發	yqff
 引起反感	yqfg
 延期付款	yqfk
 逾期付款	yqfk
@@ -109335,6 +109335,7 @@ WiFi	wifi
 遇剌	yula
 優勝劣敗	yulb
 預料	yulc
+語料	yulc
 雨量	yuld
 因勢利導	yuld
 娛樂	yule
@@ -110008,6 +110009,7 @@ WiFi	wifi
 宇宙中心	yvvx
 由衷之言	yvvy
 一直這樣	yvvy
+一致	yvw
 勇者無敵	yvwd
 嚴重危害	yvwh
 嚴重違紀	yvwj
@@ -110119,7 +110121,6 @@ WiFi	wifi
 於我而言	ywey
 疑問副詞	ywfc
 義無反顧	ywfg
-義無返顧	ywfg
 億萬富豪	ywfh
 以武犯禁	ywfj
 業務繁忙	ywfm
@@ -110401,8 +110402,8 @@ WiFi	wifi
 優秀分子	yxfz
 優秀幹部	yxgb
 有線廣播	yxgb
-運行軌道	yxgd
 硬性規定	yxgd
+運行軌道	yxgd
 有些過分	yxgf
 一些國家	yxgj
 有效功率	yxgl
@@ -110643,9 +110644,9 @@ WiFi	wifi
 越想越氣	yxyq
 硬性要求	yxyq
 有血有肉	yxyr
-影響因素	yxys
 煙消雲散	yxys
 欲仙欲死	yxys
+影響因素	yxys
 又香又甜	yxyt
 越陷越深	yxyu
 言行一致	yxyv
@@ -110865,6 +110866,7 @@ WiFi	wifi
 遠遠高於	yygy
 有一個朋友	yygy
 廮	yygy
+熒	yyh
 營	yyh
 影后	yyhb
 熒	yyhb
@@ -111414,7 +111416,6 @@ WiFi	wifi
 一字長蛇陣	yziv
 養尊處優	yziy
 紆尊降貴	yzjg
-迂尊降貴	yzjg
 移樽就教	yzjj
 睚眥俱裂	yzjl
 運足力氣	yzlq
@@ -112477,6 +112478,7 @@ WiFi	wifi
 秶	zihc
 做出恢復	zihf
 自豪	zihk
+字號	zihk
 紫紅	zihs
 自會	zihv
 字彙	zihv
@@ -113053,6 +113055,7 @@ WiFi	wifi
 左開右閉	zkyb
 遭殃	zkyh
 早已	zkyi
+造詣	zkyi
 造謠	zkyk
 左看右看	zkyk
 噪音	zkyn
@@ -113704,6 +113707,7 @@ WiFi	wifi
 自取其樂	zqql
 自欺欺人	zqqr
 自取其辱	zqqr
+暫且如此	zqrc
 在氣頭上	zqtu
 增強體質	zqtv
 在其他情況下	zqtx
@@ -114926,7 +114930,6 @@ WiFi	wifi
 總有理由	zyly
 齜牙咧嘴	zylz
 呲牙咧嘴	zylz
-齜牙裂嘴	zylz
 自有妙計	zymj
 自由美利堅	zymj
 醉眼朦朧	zyml
@@ -115211,125 +115214,6 @@ WiFi	wifi
 鐿	ocyb
 鋅	oczn
 鋯	oczr
-##for testing again
-# 䥑	Mt
-# 坨	Tl
-# 氖	Ne
-# 氙	Xe
-# 氟	F
-# 氡	Rn
-# 氦	He
-# 氧	O
-# 氪	Kr
-# 氫	H
-# 氬	Ar
-# 氮	N
-# 氯	Cl
-# 汞	Hg
-# 溴	Br
-# 砷	As
-# 砹	At
-# 硅	Si
-# 硒	Se
-# 硫	S
-# 硼	B
-# 碘	I
-# 碲	Te
-# 碳	C
-# 磷	P
-# 金	Au
-# 釓	Gd
-# 釔	Y
-# 釕	Ru
-# 釙	Po
-# 釤	Sm
-# 釩	V
-# 釷	Th
-# 釹	Nd
-# 鈀	Pd
-# 鈁	Fr
-# 鈇	Fl
-# 鈈	Pu
-# 鈉	Na
-# 鈣	Ca
-# 鈥	Ho
-# 鈦	Ti
-# 鈧	Sc
-# 鈮	Nb
-# 鈰	Ce
-# 鈷	Co
-# 鈹	Be
-# 鉀	K
-# 鉍	Bi
-# 鉑	Pt
-# 鉕	Pm
-# 鉛	Pb
-# 鉝	Lv
-# 鉨	Nh
-# 鉬	Mo
-# 鉭	Ta
-# 鉺	Er
-# 鉻	Cr
-# 鉿	Hf
-# 銀	Ag
-# 銅	Cu
-# 銠	Rh
-# 銣	Rb
-# 銥	Ir
-# 銦	In
-# 銩	Tm
-# 銪	Eu
-# 銫	Cs
-# 銻	Sb
-# 鋁	Al
-# 鋅	Zn
-# 鋇	Ba
-# 鋦	Cm
-# 鋨	Os
-# 鋯	Zr
-# 鋰	Li
-# 鋱	Tb
-# 錀	Rg
-# 錇	Bk
-# 錒	Ac
-# 錫	Sn
-# 錳	Mn
-# 錸	Re
-# 鍀	Te
-# 鍆	Md
-# 鍩	No
-# 鍶	Sr
-# 鍺	Ge
-# 鎂	Mg
-# 鎄	Es
-# 鎇	Am
-# 鎘	Cd
-# 鎢	W
-# 鎳	Ni
-# 鎵	Ga
-# 鎶	Cn
-# 鎿	Np
-# 鏌	Mc
-# 鏑	Dy
-# 鏷	Pa
-# 鐒	Lr
-# 鐠	Pr
-# 鐦	Cf
-# 鐨	Fm
-# 鐳	Ra
-# 鐵	Fe
-# 鐽	Ds
-# 鐿	Yb
-# 鑥	Lu
-# 鑪	Rf
-# 鑭	La
-# 铀	U
-# 鿫	Og
-# 鿬	Ts
-# 𨨏	Bh
-# 𨭆	Hs
-# 𨭎	Sg
-# 𬭊	Db
 
 # 開始飛鍵 xq -> xo
 罷休	baxo
@@ -115541,6 +115425,7 @@ WiFi	wifi
 袖子	xozi
 修造	xozk
 選修	xrxo
+選秀	xrxo
 星宿	xyxo
 興修	xyxo
 優秀	ybxo
@@ -116361,9 +116246,7 @@ WiFi	wifi
 按道理	adl
 暗地裏	adl
 奧地利	adl
-奧達曼	adm
 愛迪生	adu
-安釘子	adz
 阿爾法	aef
 愛爾蘭	ael
 阿爾泰	aet
@@ -116398,8 +116281,8 @@ WiFi	wifi
 阿魯巴	alb
 阿拉丁	ald
 安了個	alg
-阿嘍哈	alh
 安理會	alh
+阿嘍哈	alh
 阿聯酋	alq
 愛麗絲	als
 安樂死	als
@@ -116475,8 +116358,8 @@ WiFi	wifi
 並不會	bbh
 版本號	bbh
 辦不成	bbi
-比比看	bbk
 不包括	bbk
+比比看	bbk
 比不了	bbl
 巴比倫	bbl
 八百里	bbl
@@ -116490,7 +116373,6 @@ WiFi	wifi
 棒棒糖	bbt
 半邊天	bbt
 並不是	bbu
-不變式	bbu
 比不上	bbu
 擺擺手	bbu
 憋不住	bbv
@@ -116503,8 +116385,8 @@ WiFi	wifi
 不保險	bbx
 不必要	bby
 北冰洋	bby
-拜把子	bbz
 半輩子	bbz
+拜把子	bbz
 不錯了	bcl
 波茨坦	bct
 不存在	bcz
@@ -116529,24 +116411,24 @@ WiFi	wifi
 幫倒忙	bdm
 不定期	bdq
 冰凍期	bdq
-班得瑞	bdr
 本地人	bdr
-被打死	bds
+班得瑞	bdr
 不打算	bds
+被打死	bds
 變電所	bds
 半導體	bdt
 不對頭	bdt
 表達式	bdu
 變電站	bdv
 別當真	bdv
-不倒翁	bdw
 本單位	bdw
-不動心	bdx
+不倒翁	bdw
 北斗星	bdx
+不動心	bdx
 不等於	bdy
-不但要	bdy
 不得已	bdy
 不答應	bdy
+不但要	bdy
 半吊子	bdz
 巴爾幹	beg
 叭兒狗	beg
@@ -116554,8 +116436,8 @@ WiFi	wifi
 板兒車	bei
 白堊紀	bej
 波爾卡	bek
-包二奶	ben
 伯爾尼	ben
+包二奶	ben
 不方便	bfb
 百分百	bfb
 百分比	bfb
@@ -116564,16 +116446,16 @@ WiFi	wifi
 避風港	bfg
 暴發戶	bfh
 百分號	bfh
-百分率	bfl
 爆發力	bfl
+百分率	bfl
 播放器	bfq
 不服氣	bfq
 本分人	bfr
 比方說	bfu
 百分之	bfv
 併發症	bfv
-暴風雪	bfx
 不放心	bfx
+暴風雪	bfx
 暴風雨	bfy
 不負責	bfz
 併購案	bga
@@ -116606,8 +116488,8 @@ WiFi	wifi
 不甘心	bgx
 不高興	bgx
 被告席	bgx
-不管用	bgy
 半個月	bgy
+不管用	bgy
 不甘於	bgy
 筆桿子	bgz
 半個字	bgz
@@ -116627,10 +116509,10 @@ WiFi	wifi
 不好弄	bhn
 薄荷腦	bhn
 保皇派	bhp
-變換器	bhq
 保護區	bhq
 不合羣	bhq
 不回去	bhq
+變換器	bhq
 不好惹	bhr
 不划算	bhs
 保護傘	bhs
@@ -116674,8 +116556,8 @@ WiFi	wifi
 不經意	bjy
 敗家子	bjz
 擺架子	bjz
-伯克利	bkl
 不考慮	bkl
+伯克利	bkl
 寶可夢	bkm
 不可能	bkn
 不可逆	bkn
@@ -116721,8 +116603,8 @@ WiFi	wifi
 巴雷特	blt
 不論是	blu
 比利時	blu
-玻璃珠	blv
 避雷針	blv
+玻璃珠	blv
 芭蕾舞	blw
 宝莱坞	blw
 不理想	blx
@@ -116768,10 +116650,10 @@ WiFi	wifi
 不平等	bpd
 擺譜兒	bpe
 變頻管	bpg
-白平衡	bph
 不平衡	bph
-不平常	bpi
+白平衡	bph
 不排除	bpi
+不平常	bpi
 被騙了	bpl
 不騙你	bpn
 不匹配	bpp
@@ -116879,9 +116761,9 @@ WiFi	wifi
 不太行	btx
 不太像	btx
 扁桃腺	btx
-不統一	bty
 不同於	bty
 不同意	bty
+不統一	bty
 不是吧	bub
 不捨得	bud
 波士頓	bud
@@ -116893,8 +116775,8 @@ WiFi	wifi
 不識貨	buh
 辦事處	bui
 必勝客	buk
-不少了	bul
 不說了	bul
+不少了	bul
 半衰期	buq
 保稅區	buq
 不失爲	buw
@@ -116916,8 +116798,8 @@ WiFi	wifi
 保證金	bvj
 不着急	bvj
 標準庫	bvk
-備註欄	bvl
 板着臉	bvl
+備註欄	bvl
 不知名	bvm
 標準煤	bvm
 表侄女	bvn
@@ -116999,11 +116881,11 @@ WiFi	wifi
 保險金	bxj
 变形记	bxj
 必修課	bxk
-表現力	bxl
 不行了	bxl
+表現力	bxl
 不行嗎	bxm
-不信呢	bxn
 不像你	bxn
+不信呢	bxn
 必需品	bxp
 保修期	bxq
 白血球	bxq
@@ -117015,8 +116897,8 @@ WiFi	wifi
 半小時	bxu
 便攜式	bxu
 八小時	bxu
-八仙桌	bxv
 剝削者	bxv
+八仙桌	bxv
 表現爲	bxw
 不希望	bxw
 不小心	bxx
@@ -117037,9 +116919,9 @@ WiFi	wifi
 邊緣化	byh
 表演唱	byi
 不要緊	byj
+不要看	byk
 不愉快	byk
 半月刊	byk
-不要看	byk
 不要臉	byl
 不用了	byl
 白眼狼	byl
@@ -117093,8 +116975,8 @@ WiFi	wifi
 蠶寶寶	cbb
 從不曾	cbc
 猜不到	cbd
-從不會	cbh
 才不會	cbh
+從不會	cbh
 錯不了	cbl
 參變量	cbl
 擦邊球	cbq
@@ -117112,6 +116994,7 @@ WiFi	wifi
 粗墩墩	cdd
 CD機	cdj
 磁帶機	cdj
+菜單欄	cdl
 次大陸	cdl
 草墊子	cdz
 刺兒菜	cec
@@ -117131,8 +117014,8 @@ CD機	cdj
 詞彙學	chx
 存車處	cii
 存儲卡	cik
-才幾個	cjg
 粗加工	cjg
+才幾個	cjg
 促進派	cjp
 殘疾人	cjr
 蔥薑蒜	cjs
@@ -117206,6 +117089,7 @@ CD機	cdj
 村委會	cwh
 財務科	cwk
 錯誤率	cwl
+錯誤碼	cwm
 財務室	cwu
 磁懸浮	cxf
 雌小鬼	cxg
@@ -117261,14 +117145,12 @@ CD機	cdj
 打不了	dbl
 蛋白酶	dbm
 道不明	dbm
-但不能	dbn
 都不能	dbn
+但不能	dbn
 大半年	dbn
-蛋白尿	dbn
 都不怕	dbp
 對不起	dbq
 倒不如	dbr
-都不算	dbs
 倒不是	dbs
 打不死	dbs
 代表團	dbt
@@ -117354,8 +117236,8 @@ CD機	cdj
 豆腐塊	dfk
 單方面	dfm
 多方面	dfm
-答覆你	dfn
 豆腐腦	dfn
+答覆你	dfn
 豆腐皮	dfp
 豆腐乳	dfr
 答覆他	dft
@@ -117363,9 +117245,9 @@ CD機	cdj
 地方稅	dfu
 地方誌	dfv
 豆腐渣	dfv
-答覆我	dfw
 大範圍	dfw
 丟飯碗	dfw
+答覆我	dfw
 大方向	dfx
 地方性	dfx
 丹鳳眼	dfy
@@ -117388,8 +117270,8 @@ CD機	cdj
 跌跟頭	dgt
 等高線	dgx
 地溝油	dgy
-待會兒	dhe
 等會兒	dhe
+待會兒	dhe
 讀後感	dhg
 電火花	dhh
 大合唱	dhi
@@ -117523,8 +117405,8 @@ CD機	cdj
 地球日	dqr
 道瓊斯	dqs
 大前提	dqt
-的確是	dqu
 大趨勢	dqu
+的確是	dqu
 當權者	dqv
 大清洗	dqx
 道歉信	dqx
@@ -117572,13 +117454,16 @@ CD機	cdj
 洞庭湖	dth
 大團結	dtj
 到頭來	dtl
+地圖炮	dtp
+代替品	dtp
+當頭炮	dtp
 打頭炮	dtp
 大提琴	dtq
 帶頭人	dtr
 大頭貼	dtt
 斷頭臺	dtt
-地頭蛇	dtu
 大體上	dtu
+地頭蛇	dtu
 打頭陣	dtv
 獨特性	dtx
 打天下	dtx
@@ -117611,12 +117496,10 @@ CD機	cdj
 大丈夫	dvf
 對着幹	dvg
 動真格	dvg
-大衆化	dvh
 打招呼	dvh
 地中海	dvh
+大衆化	dvh
 打折扣	dvk
-呆住了	dvl
-電渣爐	dvl
 豆製品	dvp
 等着瞧	dvq
 敵佔區	dvq
@@ -117642,8 +117525,8 @@ CD機	cdj
 大碗茶	dwi
 端午節	dwj
 吊胃口	dwk
-都完了	dwl
 都忘了	dwl
+都完了	dwl
 對我們	dwm
 電蚊拍	dwp
 大灣區	dwq
@@ -117691,8 +117574,8 @@ CD機	cdj
 第一次	dyc
 獨一份	dyf
 第一個	dyg
-多樣化	dyh
 多元化	dyh
+多樣化	dyh
 等一會	dyh
 單引號	dyh
 打圓場	dyi
@@ -117725,9 +117608,9 @@ CD機	cdj
 第一頁	dyy
 的樣子	dyz
 多音字	dyz
+電子錶	dzb
 大字報	dzb
 大資本	dzb
-電子錶	dzb
 倒栽蔥	dzc
 肚子餓	dze
 彈子房	dzf
@@ -117739,8 +117622,8 @@ CD機	cdj
 打字機	dzj
 丁字褲	dzk
 大字庫	dzk
-都走了	dzl
 肚子裏	dzl
+都走了	dzl
 電子流	dzl
 動作片	dzp
 電子琴	dzq
@@ -117750,8 +117633,8 @@ CD機	cdj
 大赠送	dzs
 大總統	dzt
 電子書	dzu
-打嘴仗	dzv
 黨組織	dzv
+打嘴仗	dzv
 都在玩	dzw
 地藏王	dzw
 電子學	dzx
@@ -117787,8 +117670,8 @@ CD機	cdj
 俄國人	egr
 恩格斯	egs
 二鍋頭	egt
-二狗子	egz
 耳刮子	egz
+二狗子	egz
 惡狠狠	ehh
 誒嘿嘿	ehh
 二婚頭	eht
@@ -117801,18 +117684,11 @@ CD機	cdj
 已經是	eju
 二進制	ejv
 Excel	eks
-二〇八	elb
 鄂倫春	eli
-二〇九	elj
-二〇六	ell
 餓了麼	elm
-二〇七	elq
 俄羅斯	els
-二〇三	els
-二〇四	els
 二郎腿	elt
 鵝卵石	elu
-二〇五	elw
 二流子	elz
 二面角	emj
 峨眉山	emu
@@ -117992,8 +117868,8 @@ Excel	eks
 方括號	fkh
 防空炮	fkp
 方框圖	fkt
-分開說	fku
 費口舌	fku
+分開說	fku
 方塊字	fkz
 氟利昂	fla
 菲律賓	flb
@@ -118037,7 +117913,6 @@ Excel	eks
 發黴了	fml
 敷面膜	fmm
 非賣品	fmp
-房門前	fmq
 父母親	fmq
 發明權	fmq
 發明人	fmr
@@ -118152,8 +118027,8 @@ Excel	eks
 犯爲難	fwn
 服務器	fwq
 防污染	fwr
-發完貼	fwt
 防衛廳	fwt
+發完貼	fwt
 服務社	fwu
 反物質	fwv
 服務性	fwx
@@ -118165,8 +118040,8 @@ Excel	eks
 法學家	fxj
 撫卹金	fxj
 複選框	fxk
-放心了	fxl
 發現了	fxl
+放心了	fxl
 返修率	fxl
 方向盤	fxp
 分析器	fxq
@@ -118282,8 +118157,8 @@ Excel	eks
 廣東省	gdu
 跟得上	gdu
 趕得上	gdu
-管得着	gdv
 夠得着	gdv
+管得着	gdv
 各單位	gdw
 過渡性	gdx
 鬼東西	gdx
@@ -118309,7 +118184,7 @@ Excel	eks
 高分子	gfz
 怪怪的	ggd
 感光度	ggd
-剛果紅	ggh
+剛剛好	ggh
 骨骼肌	ggj
 呱呱叫	ggj
 乖乖女	ggn
@@ -118341,13 +118216,13 @@ Excel	eks
 工程車	gii
 歌唱家	gij
 工程機	gij
-滾出來	gil
 觀察力	gil
+滾出來	gil
 趕潮流	gil
 乾喫麪	gim
 觀潮派	gip
-剛出去	giq
 滾出去	giq
+剛出去	giq
 觀察所	gis
 git	git
 高產田	git
@@ -118369,8 +118244,11 @@ git	git
 公積金	gjj
 高精尖	gjj
 攻擊力	gjl
+工具欄	gjl
+工具鏈	gjl
 軌跡球	gjq
 工具人	gjr
+工具條	gjt
 工具箱	gjx
 關節炎	gjy
 關鍵字	gjz
@@ -118379,7 +118257,6 @@ git	git
 公開賽	gks
 剛開始	gku
 公開信	gkx
-芥藍菜	glc
 高利貸	gld
 規律化	glh
 過來了	gll
@@ -118407,8 +118284,8 @@ git	git
 鬼門關	gmg
 規模化	gmh
 革命家	gmj
-根目錄	gml
 購買力	gml
+根目錄	gml
 幹嘛呢	gmn
 革命派	gmp
 古墓派	gmp
@@ -118480,8 +118357,8 @@ git	git
 過堂風	gtf
 刮颱風	gtf
 高碳鋼	gtg
-個體戶	gth
 感嘆號	gth
+個體戶	gth
 共同處	gti
 鋼鐵廠	gti
 光通量	gtl
@@ -118537,11 +118414,11 @@ git	git
 關係戶	gxh
 肝吸蟲	gxi
 乾血漿	gxj
-公信力	gxl
 高效率	gxl
+公信力	gxl
 更新了	gxl
-感謝你	gxn
 高性能	gxn
+感謝你	gxn
 革新派	gxp
 感興趣	gxq
 滾雪球	gxq
@@ -118553,7 +118430,6 @@ git	git
 管閒事	gxu
 供銷社	gxu
 關係網	gxw
-共享下	gxx
 感謝信	gxx
 高血壓	gxy
 更需要	gxy
@@ -118565,18 +118441,18 @@ git	git
 過一遍	gyb
 高壓電	gyd
 過一段	gyd
-狗咬狗	gyg
 高壓鍋	gyg
+狗咬狗	gyg
 工業化	gyh
 工業界	gyj
 冠亞軍	gyj
 公益金	gyj
-夠用了	gyl
 供應鏈	gyl
+夠用了	gyl
 圭亞那	gyn
 工藝品	gyp
-工業區	gyq
 公元前	gyq
+工業區	gyq
 夠意思	gys
 更衣室	gyu
 公有制	gyv
@@ -118591,15 +118467,15 @@ git	git
 工作服	gzf
 夠資格	gzg
 乾燥劑	gzj
-骨子裏	gzl
 工作量	gzl
+骨子裏	gzl
 瓜子臉	gzl
 工作面	gzm
 工作日	gzr
 高姿態	gzt
-工作上	gzu
 工作室	gzu
 劊子手	gzu
+工作上	gzu
 工作者	gzv
 高增長	gzv
 工作證	gzv
@@ -118611,8 +118487,8 @@ git	git
 漢堡包	hbb
 還不錯	hbc
 黑板擦	hbc
-還不到	hbd
 恨不得	hbd
+還不到	hbd
 荷包蛋	hbd
 好辦法	hbf
 還不夠	hbg
@@ -118622,8 +118498,8 @@ git	git
 回不來	hbl
 花不了	hbl
 划不來	hbl
-很彆扭	hbn
 還不能	hbn
+很彆扭	hbn
 黑白片	hbp
 回不去	hbq
 還不如	hbr
@@ -118794,16 +118670,16 @@ git	git
 黃臉婆	hlp
 後來人	hlr
 昏了頭	hlt
-行列式	hlu
 花露水	hlu
+行列式	hlu
 互聯網	hlw
 好萊塢	hlw
 合理性	hlx
 毫米波	hmb
 壞毛病	hmb
 花名冊	hmc
-還沒動	hmd
 黑名單	hmd
+還沒動	hmd
 黑木耳	hme
 很麻煩	hmf
 哈密瓜	hmg
@@ -118828,10 +118704,10 @@ git	git
 華南虎	hnh
 回孃家	hnj
 混凝劑	hnj
-後腦殼	hnk
 賀年卡	hnk
-會努力	hnl
+後腦殼	hnk
 很努力	hnl
+會努力	hnl
 賀年片	hnp
 河南人	hnr
 湖南人	hnr
@@ -118847,8 +118723,8 @@ git	git
 和平鴿	hpg
 後怕虎	hph
 黃浦江	hpj
-害怕了	hpl
 很漂亮	hpl
+害怕了	hpl
 海平面	hpm
 紅撲撲	hpp
 混頻器	hpq
@@ -118887,8 +118763,8 @@ git	git
 合同工	htg
 猴頭菇	htg
 皇太后	hth
-糊塗蟲	hti
 火腿腸	hti
+糊塗蟲	hti
 航天局	htj
 回頭見	htj
 回趟家	htj
@@ -118923,8 +118799,8 @@ git	git
 很少人	hur
 花生仁	hur
 活生生	huu
-活受罪	huz
 紅十字	huz
+活受罪	huz
 號召力	hvl
 化妝品	hvp
 或者說	hvu
@@ -118950,20 +118826,20 @@ git	git
 混血兒	hxe
 好習慣	hxg
 虹吸管	hxg
-還喜歡	hxh
 很喜歡	hxh
+還喜歡	hxh
 海協會	hxh
 候選窗	hxi
 滑翔機	hxj
 很辛苦	hxk
 候選框	hxk
 候選欄	hxl
-好想你	hxn
 和稀泥	hxn
+好想你	hxn
 好心情	hxq
 幻想曲	hxq
-好心人	hxr
 候選人	hxr
+好心人	hxr
 活性炭	hxt
 好像是	hxu
 化學式	hxu
@@ -118996,9 +118872,9 @@ git	git
 好意思	hys
 合議庭	hyt
 會議室	hyu
-換一種	hyv
 換言之	hyv
 後遺症	hyv
+換一種	hyv
 還以爲	hyw
 火藥味	hyw
 好一些	hyx
@@ -119028,8 +118904,8 @@ git	git
 喫不慣	ibg
 喫不喫	ibi
 喫不開	ibk
-差不了	ibl
 喫飽了	ibl
+差不了	ibl
 差不離	ibl
 儲備糧	ibl
 唱白臉	ibl
@@ -119099,9 +118975,9 @@ git	git
 傳家寶	ijb
 衝勁兒	ije
 成就感	ijg
-成交量	ijl
-衝擊力	ijl
 長頸鹿	ijl
+衝擊力	ijl
+成交量	ijl
 出家人	ijr
 長鏡頭	ijt
 持久戰	ijv
@@ -119180,8 +119056,8 @@ git	git
 傳送門	ism
 重孫女	isn
 穿堂風	itf
-抽屜櫃	itg
 牀頭櫃	itg
+抽屜櫃	itg
 常態化	ith
 鏟土機	itj
 赤鐵礦	itk
@@ -119205,7 +119081,6 @@ git	git
 超文本	iwb
 喫完飯	iwf
 成文法	iwf
-唱完歌	iwg
 儲物櫃	iwg
 常委會	iwh
 超外差	iwi
@@ -119231,12 +119106,11 @@ git	git
 出線權	ixq
 出血熱	ixr
 儲蓄所	ixs
-出現時	ixu
 暢銷書	ixu
 超現實	ixu
 初學者	ixv
-穿小鞋	ixx
 持續性	ixx
+穿小鞋	ixx
 超小型	ixx
 程序員	ixy
 產學研	ixy
@@ -119247,10 +119121,10 @@ git	git
 喫小竈	ixz
 創業板	iyb
 臭氧層	iyc
-常言道	iyd
 差一點	iyd
-差一個	iyg
+常言道	iyd
 成員國	iyg
+差一個	iyg
 差異化	iyh
 產業化	iyh
 嘗一嘗	iyi
@@ -119258,8 +119132,8 @@ git	git
 柴油機	iyj
 差遠了	iyl
 扯遠了	iyl
-純爺們	iym
 出遠門	iym
+純爺們	iym
 喫一塹	iyq
 承運人	iyr
 超音速	iys
@@ -119274,6 +119148,7 @@ git	git
 超自然	izr
 創作者	izv
 創造者	izv
+出租屋	izw
 創造性	izx
 沉醉於	izy
 吹奏樂	izy
@@ -119285,8 +119160,8 @@ git	git
 加班費	jbf
 基本法	jbf
 基本功	jbg
-決不會	jbh
 絕不會	jbh
+決不會	jbh
 金不換	jbh
 講不出	jbi
 肩並肩	jbj
@@ -119298,7 +119173,6 @@ git	git
 絕不能	jbn
 幾百年	jbn
 聚寶盆	jbp
-就不去	jbq
 經不起	jbq
 記不清	jbq
 接班人	jbr
@@ -119332,11 +119206,12 @@ git	git
 幾點了	jdl
 驚呆了	jdl
 經得起	jdq
+接地氣	jdq
 進度條	jdt
 絕對是	jdu
 幾點鐘	jdv
-景德鎮	jdv
 經得住	jdv
+景德鎮	jdv
 井底蛙	jdw
 階段性	jdx
 決定性	jdx
@@ -119356,7 +119231,6 @@ git	git
 就是他	jet
 就是她	jet
 就是它	jet
-基爾特	jet
 就是說	jeu
 就是這	jev
 就是我	jew
@@ -119408,18 +119282,18 @@ git	git
 幾個人	jgr
 見光死	jgs
 及格賽	jgs
-賤骨頭	jgt
 結構圖	jgt
+賤骨頭	jgt
 金剛石	jgu
 井岡山	jgu
 緊箍咒	jgv
 幾個鍾	jgv
 甲骨文	jgw
-金龜婿	jgx
 結構性	jgx
 進攻性	jgx
-節骨眼	jgy
+金龜婿	jgx
 幾個月	jgy
+節骨眼	jgy
 加工業	jgy
 幾個字	jgz
 金龜子	jgz
@@ -119451,12 +119325,12 @@ git	git
 幾乎是	jhu
 交互式	jhu
 九華山	jhu
-結婚照	jhv
 結婚證	jhv
+結婚照	jhv
 計劃外	jhw
 聚合物	jhw
-計劃性	jhx
 就好像	jhx
+計劃性	jhx
 就會有	jhy
 嫁禍於	jhy
 簡化字	jhz
@@ -119501,10 +119375,10 @@ git	git
 舊金山	jju
 緊接着	jjv
 佼佼者	jjv
-拒絕我	jjw
 紀檢委	jjw
-積極性	jjx
+拒絕我	jjw
 經濟學	jjx
+積極性	jjx
 警戒線	jjx
 寄快遞	jkd
 進口貨	jkh
@@ -119535,8 +119409,8 @@ git	git
 積累率	jll
 捲簾門	jlm
 近兩年	jln
-就離譜	jlp
 紀錄片	jlp
+就離譜	jlp
 吉隆坡	jlp
 居留權	jlq
 經理人	jlr
@@ -119636,16 +119510,19 @@ git	git
 就這麼	jvm
 精製品	jvp
 截止日	jvr
-晶狀體	jvt
 腳趾頭	jvt
-就直說	jvu
+晶狀體	jvt
 簡直是	jvu
+就直說	jvu
+截止至	jvv
+金鐘罩	jvv
+救助站	jvv
 居住證	jvv
-急轉彎	jvw
 建築物	jvw
-就這些	jvx
+急轉彎	jvw
 甲狀腺	jvx
 集裝箱	jvx
+就這些	jvx
 就這樣	jvy
 就職於	jvy
 肩周炎	jvy
@@ -119665,8 +119542,8 @@ git	git
 接下來	jxl
 教學片	jxp
 解析器	jxq
-階下囚	jxq
 交響曲	jxq
+階下囚	jxq
 江西人	jxr
 江西省	jxu
 吉祥物	jxw
@@ -119692,7 +119569,6 @@ git	git
 尖子班	jzb
 極坐標	jzb
 檢字法	jzf
-就做個	jzg
 節奏感	jzg
 架子鼓	jzg
 架子花	jzh
@@ -119730,11 +119606,11 @@ git	git
 靠不住	kbv
 可比性	kbx
 可不要	kby
-扛把子	kbz
 哭鼻子	kbz
+扛把子	kbz
 康采恩	kce
-坑慘了	kcl
 看錯了	kcl
+坑慘了	kcl
 開採權	kcq
 看得懂	kdd
 空蕩蕩	kdd
@@ -119830,18 +119706,18 @@ git	git
 開綠燈	kld
 考慮到	kld
 可憐蟲	kli
-開了口	klk
 看了看	klk
-空落落	kll
+開了口	klk
 卡路里	kll
+空落落	kll
 刻錄盤	klp
-快樂水	klu
 崑崙山	klu
+快樂水	klu
 看了眼	kly
 窟窿眼	kly
 開幕詞	kmc
-苦命的	kmd
 孔明燈	kmd
+苦命的	kmd
 摳門兒	kme
 開門紅	kmh
 喀麥隆	kml
@@ -119862,7 +119738,6 @@ Keynote	knt
 肯尼亞	kny
 堪培拉	kpl
 跨平臺	kpt
-哭去吧	kqb
 狂犬病	kqb
 看清楚	kqi
 空氣錘	kqi
@@ -119872,8 +119747,8 @@ Keynote	knt
 礦泉水	kqu
 喀秋莎	kqu
 孔雀舞	kqw
-跨區域	kqy
 烤全羊	kqy
+跨區域	kqy
 苦肉計	krj
 看熱鬧	krn
 可溶性	krx
@@ -119961,8 +119836,8 @@ Keynote	knt
 看樣子	kyz
 看自己	kzj
 卡在了	kzl
-摳字眼	kzy
 看走眼	kzy
+摳字眼	kzy
 羅安達	lad
 冷冰冰	lbb
 了不得	lbd
@@ -120000,8 +119875,8 @@ Keynote	knt
 臉蛋兒	lde
 老地方	ldf
 老大哥	ldg
-來電話	ldh
 拉丁化	ldh
+來電話	ldh
 落地窗	ldi
 來得及	ldj
 勞動局	ldj
@@ -120024,6 +119899,7 @@ Keynote	knt
 兩分半	lfb
 亂紛紛	lff
 盧浮宮	lfg
+立方根	lfg
 浪費了	lfl
 兩方面	lfm
 立方米	lfm
@@ -120039,17 +119915,17 @@ Keynote	knt
 老幹部	lgb
 老古董	lgd
 連鍋端	lgd
-驢肝肺	lgf
 勞改犯	lgf
+驢肝肺	lgf
 老公公	lgg
 類固醇	lgi
 老規矩	lgj
 理工科	lgk
-了過來	lgl
 利滾利	lgl
+了過來	lgl
 老姑娘	lgn
-了過去	lgq
 盧溝橋	lgq
+了過去	lgq
 兩個人	lgr
 零關稅	lgu
 兩個鍾	lgv
@@ -120068,8 +119944,8 @@ Keynote	knt
 厲害了	lhl
 老黃曆	lhl
 癩蛤蟆	lhm
-老黃牛	lhn
 氯化鈉	lhn
+老黃牛	lhn
 來回票	lhp
 零花錢	lhq
 老好人	lhr
@@ -120098,8 +119974,8 @@ Keynote	knt
 辣椒醬	ljj
 亮晶晶	ljj
 理解力	ljl
-拉進羣	ljq
 立交橋	ljq
+拉進羣	ljq
 垃圾桶	ljt
 領獎臺	ljt
 累計數	lju
@@ -120111,8 +119987,8 @@ Keynote	knt
 冷空氣	lkq
 流口水	lku
 兩口子	lkz
-攔路虎	llh
 老齡化	llh
+攔路虎	llh
 聯絡函	llh
 老兩口	llk
 啦啦啦	lll
@@ -120161,8 +120037,8 @@ Keynote	knt
 老婆子	lpz
 老前輩	lqb
 冷啓動	lqd
-了起來	lql
 連起來	lql
+了起來	lql
 錄取線	lqx
 老人斑	lrb
 老人家	lrj
@@ -120200,8 +120076,8 @@ Keynote	knt
 老頭樂	ltl
 老太婆	ltp
 樂天派	ltp
-亂彈琴	ltq
 愣頭青	ltq
+亂彈琴	ltq
 領頭人	ltr
 擂臺賽	lts
 老太太	ltt
@@ -120221,6 +120097,7 @@ Keynote	knt
 羅生門	lum
 了上去	luq
 老實人	lur
+流水線	lux
 臨時性	lux
 歷史學	lux
 勞什子	luz
@@ -120330,9 +120207,9 @@ Keynote	knt
 莫不是	mbs
 摸不透	mbt
 綿白糖	mbt
-沒保障	mbv
 明擺着	mbv
 摸不着	mbv
+沒保障	mbv
 麪包屑	mbx
 沒保險	mbx
 沒必要	mby
@@ -120458,8 +120335,8 @@ Keynote	knt
 毛利率	mll
 摸了摸	mlm
 沒禮貌	mlm
-買路錢	mlq
 賣力氣	mlq
+買路錢	mlq
 馬拉松	mls
 麻辣燙	mlt
 馬鈴薯	mlu
@@ -120493,8 +120370,8 @@ Keynote	knt
 萌妹子	mmz
 沒面子	mmz
 明明在	mmz
-沒那個	mng
 摩納哥	mng
+沒那個	mng
 慕尼黑	mnh
 沒奈何	mnh
 摩尼教	mnj
@@ -120506,8 +120383,8 @@ Keynote	knt
 沒腦子	mnz
 沒譜兒	mpe
 毛坯房	mpf
-冒牌貨	mph
 門牌號	mph
+冒牌貨	mph
 馬屁精	mpj
 孟婆湯	mpt
 沒區別	mqb
@@ -120532,8 +120409,8 @@ Keynote	knt
 魔然简	mrj
 美人計	mrj
 猛然間	mrj
-沒人了	mrl
 沒人理	mrl
+沒人了	mrl
 賣人情	mrq
 毛茸茸	mrr
 毛絨絨	mrr
@@ -120541,8 +120418,8 @@ Keynote	knt
 默認是	mru
 美容師	mru
 默認值	mrv
-慢熱型	mrx
 沒人性	mrx
+慢熱型	mrx
 美容院	mry
 沒事吧	msb
 沒事的	msd
@@ -120550,15 +120427,12 @@ Keynote	knt
 沒時間	msj
 莫斯科	msk
 馬賽克	msk
-沒事了	msl
-馬上來	msl
 穆斯林	msl
 忙死了	msl
 沒什麼	msm
 貌似是	msu
 沒所謂	msw
 彌賽亞	msy
-馬上做	msz
 摩梭族	msz
 滿堂彩	mtc
 沒聽懂	mtd
@@ -120601,15 +120475,16 @@ Keynote	knt
 沒事了	mul
 馬上來	mul
 美少女	mun
-名士派	mup
+墨水屏	mup
+貓砂盆	mup
 賣身契	muq
 陌生人	mur
 魔術師	muu
 美術字	muz
 馬上做	muz
 門診部	mvb
-明知道	mvd
 沒找到	mvd
+明知道	mvd
 民主黨	mvd
 沒準兒	mve
 沒這個	mvg
@@ -120630,12 +120505,10 @@ Keynote	knt
 魔怔人	mvr
 沒找着	mvv
 沒指望	mvw
-買這些	mvx
-毛主席	mvx
 沒注意	mvy
 馬尾辮	mwb
-門外漢	mwh
 沒文化	mwh
+門外漢	mwh
 沒忘記	mwj
 魔物娘	mwn
 沒問題	mwt
@@ -120653,8 +120526,8 @@ Keynote	knt
 每學年	mxn
 沒懸念	mxn
 明信片	mxp
-每星期	mxq
 沒興趣	mxq
+每星期	mxq
 沒心情	mxq
 某些人	mxr
 沒心思	mxs
@@ -120678,15 +120551,16 @@ Keynote	knt
 每一分	myf
 免運費	myf
 每一個	myg
-磨洋工	myg
+某一個	myg
 沒用過	myg
+磨洋工	myg
 每一行	myh
 夢一場	myi
 母夜叉	myi
 沒意見	myj
 每一刻	myk
-沐浴露	myl
 免疫力	myl
+沐浴露	myl
 沒眼力	myl
 沒有了	myl
 每一秒	mym
@@ -120717,16 +120591,16 @@ Keynote	knt
 你愛我	naw
 暖寶寶	nbb
 蔫巴巴	nbb
-拿不動	nbd
 弄不懂	nbd
 拿不定	nbd
+拿不動	nbd
 諾貝爾	nbe
 尼泊爾	nbe
 那部分	nbf
 拗不過	nbg
-那不會	nbh
 弄不好	nbh
 捏把汗	nbh
+那不會	nbh
 難不成	nbi
 南北朝	nbi
 那不成	nbi
@@ -120760,8 +120634,8 @@ Keynote	knt
 年代末	ndm
 那當然	ndr
 拿大頭	ndt
-那倒是	ndu
 難道說	ndu
+那倒是	ndu
 耐得住	ndv
 拿得準	ndv
 尿毒症	ndv
@@ -120774,8 +120648,8 @@ Keynote	knt
 孃兒倆	nel
 娘兒們	nem
 暖風機	nfj
-哪方面	nfm
 內分泌	nfm
+哪方面	nfm
 逆反應	nfy
 尼姑庵	nga
 哪根蔥	ngc
@@ -120794,9 +120668,9 @@ Keynote	knt
 那會兒	nhe
 女孩兒	nhe
 男孩兒	nhe
-那還好	nhh
 鬧哄哄	nhh
 黏糊糊	nhh
+那還好	nhh
 黏合劑	nhj
 腦迴路	nhl
 拿回來	nhl
@@ -120829,13 +120703,12 @@ Keynote	knt
 那幾天	njt
 那件事	nju
 哪件事	nju
-哪幾種	njv
 南極洲	njv
+哪幾種	njv
 耐久性	njx
 諾基亞	njy
 拿架子	njz
 你看看	nkk
-那可是	nks
 尼克松	nks
 那可是	nku
 尿褲子	nkz
@@ -120858,8 +120731,8 @@ Keynote	knt
 那麼多	nmd
 諾曼底	nmd
 納悶兒	nme
-那麼高	nmg
 內蒙古	nmg
+那麼高	nmg
 那麼好	nmh
 那麼壞	nmh
 那麼久	nmj
@@ -120955,14 +120828,13 @@ Keynote	knt
 你無情	nwq
 腦細胞	nxb
 那些個	nxg
-那些話	nxh
 女性化	nxh
 男性化	nxh
 鬧笑話	nxh
 紐西蘭	nxl
 那些年	nxn
-哪些人	nxr
 那些人	nxr
+哪些人	nxr
 寧夏人	nxr
 腦血栓	nxu
 內向型	nxx
@@ -120984,8 +120856,8 @@ Keynote	knt
 耐用品	nyp
 年月日	nyr
 奶油色	nys
-哪一天	nyt
 那一天	nyt
+哪一天	nyt
 那一套	nyt
 你也是	nyu
 那也是	nyu
@@ -121011,10 +120883,11 @@ Office	ofs
 平安夜	pay
 跑不掉	pbd
 漂白粉	pbf
-跑不過	pbg
 皮包骨	pbg
+跑不過	pbg
 瀑布汗	pbh
 平板車	pbi
+破壁機	pbj
 漂白劑	pbj
 跑不了	pbl
 怕不怕	pbp
@@ -121038,7 +120911,6 @@ PDF	pdf
 平底鍋	pdg
 配得感	pdg
 判斷句	pdj
-跑掉了	pdl
 判斷力	pdl
 潘多拉	pdl
 拍大腿	pdt
@@ -121066,6 +120938,7 @@ PDF	pdf
 排行榜	phb
 平衡點	phd
 派活兒	phe
+拼好飯	phf
 胖乎乎	phh
 平滑肌	phj
 破壞力	phl
@@ -121085,8 +120958,8 @@ PDF	pdf
 撲克牌	pkp
 貧困線	pkx
 疲勞感	plg
-破爛貨	plh
 漂亮話	plh
+破爛貨	plh
 評論家	plj
 拼了命	plm
 婆羅門	plm
@@ -121121,9 +120994,9 @@ PPT	ppt
 PowerPoint	ppt
 撇撇嘴	ppz
 爬牆虎	pqh
-跑起來	pql
 拋棄了	pql
 爬起來	pql
+跑起來	pql
 噴氣式	pqu
 迫切性	pqx
 平日裏	prl
@@ -121135,8 +121008,8 @@ PowerPoint	ppt
 跑腿兒	pte
 普通法	ptf
 葡萄乾	ptg
-破天荒	pth
 普通話	pth
+破天荒	pth
 葡萄酒	ptj
 泡湯了	ptl
 平臺期	ptq
@@ -121174,8 +121047,8 @@ PVP	pvp
 拋物線	pwx
 培訓班	pxb
 培訓費	pxf
-拍相片	pxp
 拍胸脯	pxp
+拍相片	pxp
 貧血症	pxv
 排泄物	pxw
 平行線	pxx
@@ -121194,15 +121067,15 @@ PVP	pvp
 氣昂昂	qaa
 親愛的	qad
 千八百	qbb
-敲邊鼓	qbg
 氣不過	qbg
+敲邊鼓	qbg
 鉛筆畫	qbh
 前不久	qbj
 起步價	qbj
 情報局	qbj
 切不可	qbk
-起不來	qbl
 去不了	qbl
+起不來	qbl
 七八年	qbn
 瞧不起	qbq
 去不去	qbq
@@ -121211,9 +121084,9 @@ PVP	pvp
 卻不是	qbs
 情報所	qbs
 七八歲	qbs
-千比特	qbt
 丘比特	qbt
 前半天	qbt
+千比特	qbt
 且不說	qbu
 卻不知	qbv
 情報站	qbv
@@ -121228,8 +121101,8 @@ PVP	pvp
 清道夫	qdf
 千島湖	qdh
 氣墊船	qdi
-強多了	qdl
 取得了	qdl
+強多了	qdl
 氣動力	qdl
 瞧得起	qdq
 启动器	qdq
@@ -121253,8 +121126,8 @@ PVP	pvp
 窮光蛋	qgd
 屈光度	qgd
 前滾翻	qgf
-羣公告	qgg
 氣鼓鼓	qgg
+羣公告	qgg
 全過程	qgi
 缺根筋	qgj
 奇怪了	qgl
@@ -121313,7 +121186,6 @@ PVP	pvp
 前幾日	qjr
 前幾天	qjt
 全家桶	qjt
-情景時	qju
 起居室	qju
 全局性	qjx
 請教下	qjx
@@ -121338,8 +121210,8 @@ PVP	pvp
 千里馬	qlm
 瞧了瞧	qlq
 淺藍色	qls
-羣聊天	qlt
 前兩天	qlt
+羣聊天	qlt
 侵略者	qlv
 請聯繫	qlx
 強類型	qlx
@@ -121367,6 +121239,7 @@ PVP	pvp
 強迫症	qpv
 起跑線	qpx
 欺騙性	qpx
+蹺蹺板	qqb
 蛐蛐兒	qqe
 親切感	qqg
 全球化	qqh
@@ -121376,8 +121249,8 @@ PVP	pvp
 去死吧	qsb
 去送吧	qsb
 遣散費	qsf
-窮死了	qsl
 氣死了	qsl
+窮死了	qsl
 前蘇聯	qsl
 取色器	qsq
 氣死人	qsr
@@ -121433,8 +121306,8 @@ PVP	pvp
 強心劑	qxj
 氣象局	qxj
 七夕節	qxj
-取下了	qxl
 取消了	qxl
+取下了	qxl
 親兄妹	qxm
 前些年	qxn
 七絃琴	qxq
@@ -121460,8 +121333,8 @@ PVP	pvp
 前一天	qyt
 潛意識	qyu
 前一陣	qyv
-竊以爲	qyw
 前一晚	qyw
+竊以爲	qyw
 區域性	qyx
 起源於	qyy
 輕音樂	qyy
@@ -121508,8 +121381,8 @@ PVP	pvp
 熱風爐	rfl
 人販子	rfz
 軟骨病	rgb
-如果到	rgd
 日光燈	rgd
+如果到	rgd
 軟廣告	rgg
 人工湖	rgh
 人工林	rgl
@@ -121556,9 +121429,9 @@ PVP	pvp
 軟科學	rkx
 日喀則	rkz
 日曆表	rlb
-燃料費	rlf
 人來瘋	rlf
 如來佛	rlf
+燃料費	rlf
 人流量	rll
 熱辣辣	rll
 容量瓶	rlp
@@ -121683,7 +121556,7 @@ PVP	pvp
 腮幫子	sbz
 速測鏡	scj
 三次元	scy
-塞擦音	scy
+酸菜魚	scy
 蘇丹國	sdg
 三等獎	sdj
 SD卡	sdk
@@ -121719,8 +121592,8 @@ SD卡	sdk
 索非亞	sfy
 隨份子	sfz
 三個半	sgb
-撒個嬌	sgj
 死規矩	sgj
+撒個嬌	sgj
 蘇格蘭	sgl
 算個屁	sgp
 三個人	sgr
@@ -121728,8 +121601,8 @@ SD卡	sdk
 三個鍾	sgv
 三個月	sgy
 四個月	sgy
-四個字	sgz
 三個字	sgz
+四個字	sgz
 三合板	shb
 松花蛋	shd
 撒歡兒	she
@@ -121746,10 +121619,10 @@ SD卡	sdk
 四重奏	siz
 三句半	sjb
 私家菜	sjc
-三角帶	sjd
 三季度	sjd
 四季度	sjd
 鬆緊帶	sjd
+三角帶	sjd
 死勁兒	sje
 三角楓	sjf
 三極管	sjg
@@ -121814,15 +121687,15 @@ SD卡	sdk
 什麼事	smu
 喪門神	smu
 三明治	smv
-喪門星	smx
 三門峽	smx
+喪門星	smx
 什麼樣	smy
 掃描儀	smy
 薩摩耶	smy
 隨你吧	snb
-死腦筋	snj
 三年級	snj
 四年級	snj
+死腦筋	snj
 斯諾克	snk
 酸牛奶	snn
 死難者	snv
@@ -121892,8 +121765,8 @@ SD卡	sdk
 思想家	sxj
 四星級	sxj
 三星級	sxj
-死心了	sxl
 私下裏	sxl
+死心了	sxl
 隨想曲	sxq
 思想上	sxu
 三小時	sxu
@@ -121914,16 +121787,16 @@ SD卡	sdk
 三元里	syl
 所以能	syn
 所以呢	syn
-三丫坡	syp
 死硬派	syp
+三丫坡	syp
 所有權	syq
 所有人	syr
 所以然	syr
 掃一掃	sys
 算一算	sys
 所以說	syu
-所有值	syv
 所有制	syv
+所有值	syv
 私以爲	syw
 隨意性	syx
 飼養員	syy
@@ -121942,16 +121815,16 @@ SD卡	sdk
 太矮了	tal
 特別版	tbb
 挺不錯	tbc
-聽不到	tbd
 聽不懂	tbd
+聽不到	tbd
 通不過	tbg
 銅版畫	tbh
-逃不出	tbi
 聽不出	tbi
+逃不出	tbi
 聽不見	tbj
 太棒了	tbl
-填補了	tbl
 談不來	tbl
+填補了	tbl
 天不怕	tbp
 聽不清	tbq
 特別是	tbs
@@ -121963,8 +121836,8 @@ SD卡	sdk
 停不下	tbx
 體操隊	tcd
 挑刺兒	tce
-太菜了	tcl
 太慘了	tcl
+太菜了	tcl
 聽錯了	tcl
 探測器	tcq
 糖蛋白	tdb
@@ -122013,8 +121886,8 @@ SD卡	sdk
 同甘苦	tgk
 太貴了	tgl
 太高了	tgl
-挺過去	tgq
 彈鋼琴	tgq
+挺過去	tgq
 通古斯	tgs
 剃光頭	tgt
 聽故事	tgu
@@ -122069,7 +121942,6 @@ SD卡	sdk
 同齡人	tlr
 同路人	tlr
 托拉斯	tls
-停了停	tlt
 推了推	tlt
 舔了舔	tlt
 談了談	tlt
@@ -122082,8 +121954,8 @@ SD卡	sdk
 同盟國	tmg
 套馬杆	tmg
 他們家	tmj
-太忙了	tml
 太慢了	tml
+太忙了	tml
 托马斯	tms
 汤姆森	tms
 投名狀	tmv
@@ -122166,8 +122038,8 @@ SD卡	sdk
 圖書館	tug
 聽說過	tug
 挺適合	tuh
-太帥了	tul
 太少了	tul
+太帥了	tul
 調試器	tuq
 特殊性	tux
 提示音	tuy
@@ -122175,12 +122047,11 @@ SD卡	sdk
 土政策	tvc
 天知道	tvd
 同質化	tvh
-太直接	tvj
-天主教	tvj
 彈指間	tvj
-偷着樂	tvl
-通脹率	tvl
+天主教	tvj
 通知欄	tvl
+通脹率	tvl
+偷着樂	tvl
 同志們	tvm
 體制內	tvn
 統治權	tvq
@@ -122240,8 +122111,8 @@ SD卡	sdk
 吐谷渾	tyh
 體育場	tyi
 體育課	tyk
-圖一樂	tyl
 同意了	tyl
+圖一樂	tyl
 太陽能	tyn
 拖油瓶	typ
 頭一炮	typ
@@ -122310,8 +122181,8 @@ SD卡	sdk
 手動擋	udd
 說得對	udd
 順道兒	ude
-水電費	udf
 士大夫	udf
+水電費	udf
 十多個	udg
 時代感	udg
 說得好	udh
@@ -122322,8 +122193,8 @@ SD卡	sdk
 睡大覺	udj
 水電局	udj
 聖誕卡	udk
-受得了	udl
 收到了	udl
+受得了	udl
 上當了	udl
 收到沒	udm
 十多年	udn
@@ -122341,8 +122212,8 @@ SD卡	sdk
 十二點	ued
 十二分	uef
 十二年	uen
-十二三	ues
 十二歲	ues
+十二三	ues
 十二月	uey
 順風耳	ufe
 煞風景	ufj
@@ -122354,8 +122225,8 @@ SD卡	sdk
 閃光燈	ugd
 石敢當	ugd
 山溝溝	ugg
-手工活	ugh
 說怪話	ugh
+手工活	ugh
 受夠了	ugl
 摔跟頭	ugt
 燒高香	ugx
@@ -122372,17 +122243,18 @@ SD卡	sdk
 實話說	uhu
 上海市	uhu
 石灰石	uhu
-耍花招	uhv
 受害者	uhv
 水滸傳	uhv
+耍花招	uhv
 深呼吸	uhx
 售貨員	uhy
 生產力	uil
 生成器	uiq
 雙肩包	ujb
 神經病	ujb
-十幾個	ujg
+時間點	ujd
 世界觀	ujg
+十幾個	ujg
 手機號	ujh
 時間差	uji
 時間戳	uji
@@ -122459,8 +122331,8 @@ SD卡	sdk
 說明文	umw
 手慢無	umw
 石棉瓦	umw
-石墨烯	umx
 生命線	umx
+石墨烯	umx
 是沒有	umy
 守門員	umy
 數目字	umz
@@ -122471,9 +122343,9 @@ SD卡	sdk
 少年宮	ung
 水暖工	ung
 水泥廠	uni
-神農架	unj
 傷腦筋	unj
 霎那間	unj
+神農架	unj
 少奶奶	unn
 上哪去	unq
 少年人	unr
@@ -122507,9 +122379,9 @@ SD卡	sdk
 雙曲面	uqm
 申請人	uqr
 十七歲	uqs
-神槍手	uqu
-手牽手	uqu
 申請書	uqu
+手牽手	uqu
+神槍手	uqu
 雙曲線	uqx
 殺人案	ura
 說人話	urh
@@ -122517,8 +122389,8 @@ SD卡	sdk
 雙刃劍	urj
 收容所	urs
 雙人舞	urw
-傷人心	urx
 水溶性	urx
+傷人心	urx
 水溶液	ury
 生死簿	usb
 十三點	usd
@@ -122602,8 +122474,8 @@ SD卡	sdk
 上午好	uwh
 睡午覺	uwj
 稅務局	uwj
-耍無賴	uwl
 食物鏈	uwl
+耍無賴	uwl
 視網膜	uwm
 數位屏	uwp
 生物圈	uwq
@@ -122620,8 +122492,8 @@ SD卡	sdk
 生物學	uwx
 啥玩意	uwy
 朔望月	uwy
-手寫板	uxb
 上下班	uxb
+手寫板	uxb
 雙下巴	uxb
 師兄弟	uxd
 少先隊	uxd
@@ -122637,8 +122509,8 @@ SD卡	sdk
 升學率	uxl
 睡醒了	uxl
 上下鋪	uxp
-說下去	uxq
 實習期	uxq
+說下去	uxq
 市轄區	uxq
 雙休日	uxr
 手下人	uxr
@@ -122651,12 +122523,12 @@ SD卡	sdk
 上下文	uxw
 時效性	uxx
 首選項	uxx
-耍心眼	uxy
 商學院	uxy
 受限於	uxy
+耍心眼	uxy
 使性子	uxz
-試用版	uyb
 實驗班	uyb
+試用版	uyb
 上一次	uyc
 上一代	uyd
 十一點	uyd
@@ -122670,7 +122542,6 @@ SD卡	sdk
 雙月刊	uyk
 收益率	uyl
 失業率	uyl
-十一年	uyn
 上一年	uyn
 十餘年	uyn
 雙眼皮	uyp
@@ -122688,8 +122559,8 @@ SD卡	sdk
 是一種	uyv
 受益者	uyv
 是因爲	uyw
-試一下	uyx
 實用性	uyx
+試一下	uyx
 少一些	uyx
 適用於	uyy
 十一月	uyy
@@ -122743,12 +122614,12 @@ SD卡	sdk
 致悼詞	vdc
 知道的	vdd
 這點兒	vde
-招待會	vdh
 這段話	vdh
+招待會	vdh
 摺疊牀	vdi
 戰鬥機	vdj
-戰鬥力	vdl
 找到了	vdl
+戰鬥力	vdl
 知道了	vdl
 知道嗎	vdm
 正當年	vdn
@@ -122772,7 +122643,6 @@ SD卡	sdk
 直勾勾	vgg
 中國城	vgi
 諸葛亮	vgl
-中國夢	vgm
 這個人	vgr
 整個人	vgr
 撰稿人	vgr
@@ -122782,10 +122652,8 @@ SD卡	sdk
 植根於	vgy
 漲工資	vgz
 這個字	vgz
-政工組	vgz
 指揮官	vhg
 真好看	vhk
-真會算	vhs
 指揮所	vhs
 裝糊塗	vht
 這回事	vhu
@@ -122801,7 +122669,6 @@ SD卡	sdk
 證監會	vjh
 張家界	vjj
 張家口	vjk
-炸醬麪	vjm
 這幾年	vjn
 中間派	vjp
 椎間盤	vjp
@@ -122809,6 +122676,7 @@ SD卡	sdk
 中间人	vjr
 召集人	vjr
 這幾天	vjt
+中間態	vjt
 中間體	vjt
 這件事	vju
 浙江省	vju
@@ -122828,8 +122696,8 @@ SD卡	sdk
 之類的	vld
 着力點	vld
 直流電	vld
-紙老虎	vlh
 展覽會	vlh
+紙老虎	vlh
 重力場	vli
 重量級	vlj
 主力軍	vlj
@@ -122844,9 +122712,9 @@ SD卡	sdk
 致力於	vly
 正離子	vlz
 這麼笨	vmb
-這麼菜	vmc
 這麼慘	vmc
 捉迷藏	vmc
+這麼菜	vmc
 這麼的	vmd
 這麼點	vmd
 這麼多	vmd
@@ -122856,16 +122724,15 @@ SD卡	sdk
 專賣店	vmd
 照面兒	vme
 找麻煩	vmf
-這麼怪	vmg
 這麼貴	vmg
+這麼怪	vmg
 芝麻官	vmg
 這麼好	vmh
 這麼壞	vmh
 專門化	vmh
-這麼醜	vmi
 這麼差	vmi
+這麼長	vmi
 種馬場	vmi
-貯木場	vmi
 這麼久	vmj
 真沒勁	vmj
 這麼快	vmk
@@ -122876,13 +122743,13 @@ SD卡	sdk
 這麼慢	vmm
 裝門面	vmm
 這麼猛	vmm
-這麼牛	vmn
 這麼難	vmn
 啄木鳥	vmn
+這麼牛	vmn
 丈母孃	vmn
 這麼胖	vmp
-這麼巧	vmq
 這麼強	vmq
+這麼巧	vmq
 這麼窮	vmq
 掌門人	vmr
 證明人	vmr
@@ -122893,17 +122760,16 @@ SD卡	sdk
 這麼少	vmu
 證明書	vmu
 這麼爽	vmu
-正面照	vmv
-這麼長	vmv
 中美洲	vmv
 這麼着	vmv
+正面照	vmv
 這麼晚	vmw
 這麼想	vmx
 這麼小	vmx
 這麼香	vmx
 證明信	vmx
-這麼有	vmy
 這麼遠	vmy
+這麼有	vmy
 這麼樣	vmy
 這麼早	vmz
 摘帽子	vmz
@@ -122913,8 +122779,8 @@ SD卡	sdk
 智能化	vnh
 中南海	vnh
 指南車	vni
-這你就	vnj
 滯納金	vnj
+這你就	vnj
 正能量	vnl
 中年人	vnr
 這年頭	vnt
@@ -122978,6 +122844,7 @@ SD卡	sdk
 整條街	vtj
 這條路	vtl
 狀態欄	vtl
+狀態碼	vtm
 真他媽	vtm
 站臺票	vtp
 主題曲	vtq
@@ -123005,8 +122872,9 @@ SD卡	sdk
 政治化	vvh
 着重號	vvh
 主戰場	vvi
-找找看	vvk
+榨汁機	vvj
 政治課	vvk
+找找看	vvk
 住宅樓	vvl
 周志農	vvn
 戰爭片	vvp
@@ -123026,8 +122894,8 @@ SD卡	sdk
 賺外快	vwk
 中文名	vwm
 重武器	vwq
-植物人	vwr
 債務人	vwr
+植物人	vwr
 植物體	vwt
 中位數	vwu
 植物學	vwx
@@ -123045,8 +122913,8 @@ SD卡	sdk
 真心話	vxh
 照相機	vxj
 哲學家	vxj
-執行率	vxl
 執行力	vxl
+執行率	vxl
 主旋律	vxl
 這些年	vxn
 滯銷品	vxp
@@ -123062,9 +122930,9 @@ SD卡	sdk
 只需要	vxy
 只限於	vxy
 中西醫	vxy
-直性子	vxz
 這下子	vxz
 追星族	vxz
+直性子	vxz
 這一步	vyb
 職業病	vyb
 志願兵	vyb
@@ -123074,19 +122942,19 @@ SD卡	sdk
 中藥店	vyd
 這一點	vyd
 障眼法	vyf
-這有個	vyg
 找一個	vyg
 正義感	vyg
-專業戶	vyh
+這有個	vyg
 職業化	vyh
+專業戶	vyh
 這一回	vyh
 製藥廠	vyi
 製衣廠	vyi
 轉眼間	vyj
 照妖鏡	vyj
-這樣看	vyk
 專業課	vyk
 這一塊	vyk
+這樣看	vyk
 注意力	vyl
 這樣了	vyl
 至於嗎	vym
@@ -123095,9 +122963,9 @@ SD卡	sdk
 轉一圈	vyq
 竹葉青	vyq
 佔有權	vyq
-這意思	vys
-重元素	vys
 這也算	vys
+重元素	vys
+這意思	vys
 這一天	vyt
 這一套	vyt
 主要是	vyu
@@ -123110,16 +122978,16 @@ SD卡	sdk
 正因爲	vyw
 只因爲	vyw
 中英文	vyw
-這也行	vyx
 重要性	vyx
 睜眼瞎	vyx
+這也行	vyx
 着眼於	vyy
 這樣子	vyz
 駐在國	vzg
 梔子花	vzh
 製造廠	vzi
-重災區	vzq
 著作權	vzq
+重災區	vzq
 製作人	vzr
 竹字頭	vzt
 製造商	vzu
@@ -123134,9 +123002,9 @@ SD卡	sdk
 我不會	wbh
 五筆畫	wbh
 完不成	wbi
-玩不來	wbl
 微波爐	wbl
 忘不了	wbl
+玩不來	wbl
 玩不起	wbq
 無不是	wbs
 未必是	wbu
@@ -123185,8 +123053,8 @@ SD卡	sdk
 溫哥華	wgh
 烏骨雞	wgj
 瓦崗軍	wgj
-問過了	wgl
 玩夠了	wgl
+問過了	wgl
 亡國奴	wgn
 瓦格納	wgn
 頑固派	wgp
@@ -123220,8 +123088,9 @@ SD卡	sdk
 無重碼	wim
 未成年	win
 無產者	wiv
-微程序	wix
+未承想	wix
 無襯線	wix
+微程序	wix
 文昌魚	wiy
 微積分	wjf
 微架構	wjg
@@ -123286,12 +123155,11 @@ SD卡	sdk
 窩囊廢	wnf
 無奈何	wnh
 挖泥船	wni
-忘年交	wnj
 五年級	wnj
+忘年交	wnj
 萬能鍵	wnj
-玩膩了	wnl
 萬年曆	wnl
-維尼綸	wnl
+玩膩了	wnl
 窩囊氣	wnq
 威尼斯	wns
 維納斯	wns
@@ -123400,8 +123268,8 @@ Word	wrd
 無響應	wxy
 未響應	wxy
 晚香玉	wxy
-晚一步	wyb
 萬用表	wyb
+晚一步	wyb
 晚一點	wyd
 無影燈	wyd
 玩意兒	wye
@@ -123423,16 +123291,16 @@ Word	wrd
 無意識	wyu
 武夷山	wyu
 無意中	wyv
-誤以爲	wyw
 文言文	wyw
+誤以爲	wyw
 玩一玩	wyw
 問一下	wyx
 玩遊戲	wyx
 聞一下	wyx
 網易雲	wyy
-烏泱泱	wyy
 無意義	wyy
 無異於	wyy
+烏泱泱	wyy
 烏鴉嘴	wyz
 外祖父	wzf
 屋子裏	wzl
@@ -123457,18 +123325,18 @@ Word	wrd
 想不出	xbi
 相比較	xbj
 香檳酒	xbj
-想不開	xbk
 星巴克	xbk
-學不來	xbl
+想不開	xbk
 下班了	xbl
 下不來	xbl
 小白臉	xbl
 鄉巴佬	xbl
+學不來	xbl
 小保姆	xbm
 下半年	xbn
 西部片	xbp
-新標籤	xbq
 想不起	xbq
+新標籤	xbq
 選拔賽	xbs
 小癟三	xbs
 想不通	xbt
@@ -123529,15 +123397,15 @@ Word	wrd
 現而今	xej
 小兒科	xek
 性惡論	xel
-小而美	xem
 小惡魔	xem
+小而美	xem
 小而全	xeq
 形而上	xeu
 形而下	xex
 小兒子	xez
 矽肺病	xfb
-消防隊	xfd
 小幅度	xfd
+消防隊	xfd
 先鋒隊	xfd
 媳婦兒	xfe
 洗髮膏	xfg
@@ -123570,15 +123438,15 @@ Word	wrd
 習慣了	xgl
 醒過來	xgl
 想過沒	xgm
-想跟你	xgn
 小姑娘	xgn
+想跟你	xgn
 小鋼炮	xgp
 修改器	xgq
 西瓜瓤	xgr
 香港人	xgr
 細高挑	xgt
-性格上	xgu
 習慣上	xgu
+性格上	xgu
 習慣性	xgx
 相關性	xgx
 習慣於	xgy
@@ -123598,16 +123466,16 @@ Word	wrd
 笑哈哈	xhh
 小合唱	xhi
 尋呼機	xhj
-想好了	xhl
 學會了	xhl
+想好了	xhl
 西葫蘆	xhl
 喜歡嗎	xhm
 消化酶	xhm
 喜歡你	xhn
 瞎胡鬧	xhn
 消耗品	xhp
-下回去	xhq
 血汗錢	xhq
+下回去	xhq
 猩紅熱	xhr
 猩紅色	xhs
 小胡桃	xht
@@ -123642,7 +123510,6 @@ Word	wrd
 洗潔精	xjj
 小九九	xjj
 戲劇家	xjj
-玄簡君	xjj
 小金庫	xjk
 下結論	xjl
 下腳料	xjl
@@ -123684,10 +123551,12 @@ Word	wrd
 下禮拜	xlb
 性冷淡	xld
 巡邏隊	xld
+西里爾	xle
 洗理費	xlf
 修理工	xlg
 小狼毫	xlh
 心裏話	xlh
+西蘭花	xlh
 修理廠	xli
 行李架	xlj
 小兩口	xlk
@@ -123703,8 +123572,8 @@ Word	wrd
 心理學	xlx
 想了想	xlx
 笑了笑	xlx
-敘利亞	xly
 夏令營	xly
+敘利亞	xly
 新路子	xlz
 瞎忙活	xmh
 笑面虎	xmh
@@ -123730,8 +123599,8 @@ Word	wrd
 小朋友	xpy
 學前班	xqb
 需求側	xqc
-小企鵝	xqe
 星期二	xqe
+小企鵝	xqe
 享清福	xqf
 小氣鬼	xqg
 想清楚	xqi
@@ -123821,8 +123690,8 @@ Word	wrd
 縣知事	xvu
 旋轉軸	xvv
 下週五	xvw
-想這些	xvx
 象徵性	xvx
+想這些	xvx
 下週一	xvy
 懸濁液	xvy
 掀桌子	xvz
@@ -123885,8 +123754,8 @@ Word	wrd
 下意識	xyu
 協議書	xyu
 想一想	xyx
-小姨子	xyz
 小燕子	xyz
+小姨子	xyz
 現在不	xzb
 心臟病	xzb
 小字報	xzb
@@ -123941,8 +123810,8 @@ Word	wrd
 要不要	yby
 一輩子	ybz
 一次次	ycc
-一次的	ycd
 藥材店	ycd
+一次的	ycd
 隱藏分	ycf
 油菜花	ych
 原材料	ycl
@@ -123958,10 +123827,10 @@ Word	wrd
 移動端	ydd
 一點兒	yde
 有點兒	yde
-羊癲瘋	ydf
 一頓飯	ydf
-有代溝	ydg
+羊癲瘋	ydf
 一等功	ydg
+有代溝	ydg
 一定會	ydh
 一段話	ydh
 運動會	ydh
@@ -123992,9 +123861,8 @@ Word	wrd
 有道是	ydu
 應當說	ydu
 有點事	ydu
-源地址	ydv
 用得着	ydv
-一黨制	ydv
+源地址	ydv
 亞丁灣	ydw
 有點像	ydx
 運動鞋	ydx
@@ -124003,15 +123871,15 @@ Word	wrd
 一定要	ydy
 運動員	ydy
 印度洋	ydy
-一袋子	ydz
 一大早	ydz
 一肚子	ydz
+一袋子	ydz
 幼兒期	yeq
 一二三	yes
 雅爾塔	yet
 幼兒園	yey
-幺蛾子	yez
 一而再	yez
+幺蛾子	yez
 有分寸	yfc
 有範兒	yfe
 一幅畫	yfh
@@ -124030,9 +123898,9 @@ Word	wrd
 樂府詩	yfu
 一分鐘	yfv
 預防針	yfv
-運費險	yfx
 一封信	yfx
 原發性	yfx
+運費險	yfx
 依附於	yfy
 一分子	yfz
 遺腹子	yfz
@@ -124092,8 +123960,8 @@ Word	wrd
 銀河系	yhx
 宇航員	yhy
 頤和園	yhy
-一會再	yhz
 硬漢子	yhz
+一會再	yhz
 陰沉沉	yii
 一場空	yik
 已處理	yil
@@ -124120,9 +123988,9 @@ Word	wrd
 也可以	yky
 一覽表	ylb
 一兩次	ylc
-伊利丹	yld
 醫療隊	yld
 一兩點	yld
+伊利丹	yld
 醫療費	ylf
 一兩個	ylg
 易拉罐	ylg
@@ -124137,12 +124005,12 @@ Word	wrd
 鴨綠江	ylj
 御林軍	ylj
 伊拉克	ylk
-要來了	yll
 又來了	yll
+要來了	yll
 圓溜溜	yll
+躍龍門	ylm
 贏了嗎	ylm
 月亮門	ylm
-躍龍門	ylm
 一兩年	yln
 陽曆年	yln
 玉蘭片	ylp
@@ -124156,9 +124024,9 @@ Word	wrd
 原來是	ylu
 一路上	ylu
 閱覽室	ylu
-言論中	ylv
 意料中	ylv
 醫療站	ylv
+言論中	ylv
 閻羅王	ylw
 議論文	ylw
 娛樂性	ylx
@@ -124234,10 +124102,10 @@ Word	wrd
 與其說	yqu
 搖錢樹	yqu
 有氣質	yqv
-一千五	yqw
 野薔薇	yqw
-一起想	yqx
+一千五	yqw
 一起向	yqx
+一起想	yqx
 有求於	yqy
 一起做	yqz
 一清早	yqz
@@ -124312,9 +124180,9 @@ Word	wrd
 嚴重性	yvx
 一炷香	yvx
 以至於	yvy
-以致於	yvy
 有助於	yvy
 一轉眼	yvy
+以致於	yvy
 一陣子	yvz
 英文版	ywb
 義務兵	ywb
@@ -124335,8 +124203,8 @@ Word	wrd
 英文名	ywm
 一萬年	ywn
 洋務派	ywp
-圓舞曲	ywq
 冤枉錢	ywq
+圓舞曲	ywq
 醫務所	yws
 有問題	ywt
 以爲是	ywu
@@ -124356,8 +124224,8 @@ Word	wrd
 遊戲本	yxb
 一小撮	yxc
 魚腥草	yxc
-一小段	yxd
 一想到	yxd
+一小段	yxd
 壓箱底	yxd
 一下兒	yxe
 右下方	yxf
@@ -124366,12 +124234,12 @@ Word	wrd
 優先股	yxg
 一小會	yxh
 一席話	yxh
-優先級	yxj
 遊戲機	yxj
+優先級	yxj
 右下角	yxj
 元宵節	yxj
-一系列	yxl
 影響力	yxl
+一系列	yxl
 印象里	yxl
 音形碼	yxm
 印象派	yxp
@@ -124399,9 +124267,9 @@ Word	wrd
 有一個	yyg
 優越感	yyg
 音樂會	yyh
-壓壓驚	yyj
 預言家	yyj
 有意見	yyj
+壓壓驚	yyj
 游泳圈	yyq
 一夜情	yyq
 有緣人	yyr
@@ -124435,12 +124303,12 @@ Word	wrd
 做不好	zbh
 總不會	zbh
 做不出	zbi
-再不濟	zbj
 資本家	zbj
 總編輯	zbj
+再不濟	zbj
 走不開	zbk
-走不了	zbl
 做不了	zbl
+走不了	zbl
 資本論	zbl
 總不能	zbn
 滋補品	zbp
@@ -124454,8 +124322,8 @@ Word	wrd
 坐標系	zbx
 贊比亞	zby
 在不在	zbz
-坐地板	zdb
 子弟兵	zdb
+坐地板	zdb
 最低層	zdc
 自動擋	zdd
 最低點	zdd
@@ -124493,8 +124361,8 @@ Word	wrd
 做廣告	zgg
 總工會	zgh
 走過場	zgi
-走過來	zgl
 足夠了	zgl
+走過來	zgl
 做鬼臉	zgl
 在幹嘛	zgm
 自耕農	zgn
@@ -124523,8 +124391,8 @@ Word	wrd
 棗紅色	zhs
 再回頭	zht
 縱橫談	zht
-咋回事	zhu
 最好是	zhu
+咋回事	zhu
 綜合性	zhx
 自畫像	zhx
 綜合語	zhy
@@ -124542,8 +124410,8 @@ Word	wrd
 自己人	zjr
 總決賽	zjs
 紫金山	zju
-自覺性	zjx
 總結性	zjx
+自覺性	zjx
 自駕遊	zjy
 自解壓	zjy
 自控力	zkl
@@ -124569,8 +124437,8 @@ Word	wrd
 怎麼才	zmc
 走馬燈	zmd
 怎麼讀	zmd
-怎麼關	zmg
 怎麼搞	zmg
+怎麼關	zmg
 讚美歌	zmg
 怎麼會	zmh
 怎麼成	zmi
@@ -124585,8 +124453,8 @@ Word	wrd
 做買賣	zmm
 怎麼能	zmn
 怎麼破	zmp
-自貿區	zmq
 奏鳴曲	zmq
+自貿區	zmq
 怎麼算	zms
 自媒體	zmt
 怎麼說	zmu
@@ -124610,10 +124478,10 @@ Word	wrd
 左前方	zqf
 足球場	zqi
 作曲家	zqj
-組起來	zql
 責權利	zql
-最全面	zqm
+組起來	zql
 最起碼	zqm
+最全面	zqm
 走親戚	zqq
 做圈套	zqt
 自然村	zrc
@@ -124662,15 +124530,15 @@ Word	wrd
 早知道	zvd
 增長點	zvd
 在這個	zvg
-子賬號	zvh
 總指揮	zvh
+子賬號	zvh
 造紙廠	zvi
 增長率	zvl
 在這裏	zvl
 在這呢	zvn
 在製品	zvp
-走着瞧	zvq
 自治區	zvq
+走着瞧	zvq
 增值稅	zvu
 雜誌社	zvu
 組織者	zvv
@@ -124730,13 +124598,12 @@ Word	wrd
 早已是	zyu
 左右手	zyu
 遭遇戰	zyv
-總以爲	zyw
 自以爲	zyw
+總以爲	zyw
 做一些	zyx
 做一下	zyx
-作用域	zyy
 自由泳	zyy
-總醫院	zyy
+作用域	zyy
 怎樣做	zyz
 坐月子	zyz
 縱坐標	zzb

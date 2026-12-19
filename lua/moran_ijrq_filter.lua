@@ -82,7 +82,7 @@ function Module.func(t_input, env)
         env.last_timestamp = env.get_time_ms()
         yield(first_cand)
         moran.yield_all(iter)
-    elseif input_len == 5 or input_len == 7 or input_len == 9 then
+    elseif (input_len == 5 or input_len == 7 or input_len == 9) and env.last_first_cand then
         local iter = moran.make_peekable(iter)
         local first = iter:peek()
         if not first then  -- No candidates
@@ -95,9 +95,14 @@ function Module.func(t_input, env)
             return
         end
 
-        -- If the user types auxcode super fast, then we should NOT
+        if not Module.debounce(env)
+        -- ^ If the user types auxcode super fast, then we should NOT
         -- attempt to postpone first cand.
-        if not Module.debounce(env) then
+            or not moran.str_is_chinese(first.text)
+        -- ^ Should only postpone candidates from the smart
+        -- translator.  But, alas, it's impossible to know for sure.
+        -- This is just a heuristic.
+        then
             moran.yield_all(iter)
             return
         end
