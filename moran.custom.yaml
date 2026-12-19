@@ -10,8 +10,19 @@ patch:
     reset: 0
   # 拆分提示：默认开启，显示自然码辅码拆分。
   switches/@7/reset: 1
-  # 拆分提示范围：单字与词语候选都显示拆分。
+  # 拆分提示范围：多字候选每字只显示第一个拆分，避免联想词注释过长。
+  chaifen/opencc_config: moran_chaifen_compact.json
   chaifen/tips: all
+  # 单字候选再显示该字全部拆分；多字候选继承上面的精简结果。
+  chaifen_full:
+    option_name: chaifen
+    opencc_config: moran_chaifen.json
+    tips: char
+    show_in_comment: true
+    comment_format:
+      - "xform/-/ /"
+      - "xform/〕〔/｜/"
+  engine/filters/@before 12: simplifier@chaifen_full
   # 拼音提示：默认关闭；需要时用 Ctrl+. 临时开启，原功能保留。
   switches/@8/reset: 0
   # 通用字符集仅显示简化字；切换“增广”仍是手动行为。
