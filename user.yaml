@@ -1,10 +1,5 @@
 var:
-  last_build_time: 1797597743
-  option:
-    ascii_punct: false
-    emoji: true
-    full_shape: false
-    unicode_comment: false
+  last_build_time: 1797646043
   previously_selected_schema: moran
   schema_access_time:
     PY_c: 1791158485

@@ -1,0 +1,16 @@
+# 魔然个人设置
+# 升级基础配置后只保留本文件中的 patch 覆盖项。
+patch:
+  # 表情候选：默认关闭，避免插入候选前排；需要时用 Ctrl+Q 临时开启。
+  switches/@3/reset: 0
+  # 简繁选项：仅保留简体与手动繁体转换；默认简体。
+  switches/@4/+:
+    options: [std_s, std_s2t]
+    states: [简, 繁]
+    reset: 0
+  # 拆分提示：默认开启，显示自然码辅码拆分。
+  switches/@7/reset: 1
+  # 拼音提示：默认关闭；需要时用 Ctrl+. 临时开启，原功能保留。
+  switches/@8/reset: 0
+  # 通用字符集仅显示简化字；切换“增广”仍是手动行为。
+  moran/charset: simp

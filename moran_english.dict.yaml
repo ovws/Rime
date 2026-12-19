@@ -6,7 +6,7 @@
 
 ---
 name: moran_english
-version: "20260823"
+version: "20261026"
 sort: original
 use_preset_vocabulary: false
 ...
@@ -13583,7 +13583,6 @@ dysuria	dysuria
 dziggetai	dziggetai
 décolleté	decollete
 décor	decor
-déjà vu	dejavu
 déjà vu	dejavu
 döner	doner
 dürüm	durum
@@ -34624,6 +34623,7 @@ raise	raise
 raised	raised
 raisin	raisin
 raising	raising
+raison d'être	raisondetre
 raja	raja
 rajah	rajah
 rake	rake
@@ -47107,10 +47107,9 @@ zymometer	zymometer
 zymosis	zymosis
 zymotic	zymotic
 à la carte	alacarte
-Škoda	Skoda
 μTorrent	uTorrent
 
-# 非小寫字母起始的詞語
+# 大寫母起始的詞語
 
 3D	3D
 404 Not Found	404NotFound
@@ -48431,6 +48430,7 @@ Bloomfield	Bloomfield
 Bloomington	Bloomington
 Bloomsbury	Bloomsbury
 Bluebeard	Bluebeard
+Bluesky	Bluesky
 Blum	Blum
 Boabdil	Boabdil
 Boadicea	Boadicea
@@ -50101,7 +50101,6 @@ Dylan	Dylan
 Dynel	Dynel
 Dzerzhinsk	Dzerzhinsk
 Dzungaria	Dzungaria
-Déjà vu	Dejavu
 EAM	EAM
 ECG	ECG
 EDP	EDP
@@ -50717,6 +50716,8 @@ GDPR	GDPR
 GFM	GFM
 GFW	GFW
 GIF	GIF
+GIMP	GIMP
+GLM	GLM
 GMT	GMT
 GNOME	GNOME
 GNU	GNU
@@ -51725,6 +51726,7 @@ Hygeia	Hygeia
 Hyksos	Hyksos
 Hymen	Hymen
 Hymettus	Hymettus
+Hyper-V	HyperV
 HyperText Markup Language	HyperTextMarkupLanguage
 Hyperborean	Hyperborean
 Hyperion	Hyperion
@@ -51746,6 +51748,7 @@ ICMP	ICMP
 ICP	ICP
 ICSH	ICSH
 IDA	IDA
+IDA Pro	IDAPro
 IDE	IDE
 IDEA Community	IDEACommunity
 IDEA Ultimate	IDEAUltimate
@@ -51863,6 +51866,7 @@ Ingres	Ingres
 Inhambane	Inhambane
 Injun	Injun
 Inkerman	Inkerman
+Inkscape	Inkscape
 Inn	Inn
 Innsbruck	Innsbruck
 Instacast	Instacast
@@ -54120,6 +54124,7 @@ Nuristan	Nuristan
 Nurmi	Nurmi
 Nusku	Nusku
 Nut	Nut
+Nvidia	Nvidia
 Nvim	Nvim
 Nyasaland	Nyasaland
 Nyaya	Nyaya
@@ -54946,6 +54951,8 @@ Pythia	Pythia
 Pythian	Pythian
 Python	Python
 Pyxis	Pyxis
+QED	QED
+QED	Q.E.D.
 QKtP	QKtP
 QNP	QNP
 QSpace	QSpace
@@ -57160,6 +57167,7 @@ Word	Word
 WordPress	WordPress
 Wordle	Wordle
 Wordsworth	Wordsworth
+WorkBuddy	WorkBuddy
 WorkFlowy	WorkFlowy
 Workers	Workers
 Workflow	Workflow
@@ -57337,3 +57345,4 @@ Zwinglian	Zwinglian
 Zwolle	Zwolle
 Zworykin	Zworykin
 Zyrian	Zyrian
+Škoda	Skoda
