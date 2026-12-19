@@ -193,7 +193,8 @@ keyboard:
 # RIME 引擎相关配置
 rime:
   maximumNumberOfCandidateWords: 100
-  keyValueOfSwitchSimplifiedAndTraditional: traditionalization
+  # 魔然的简繁选项：std_s2t 为「繁」，关闭即简体（对应 moran.custom.yaml 的 switches/@4）
+  keyValueOfSwitchSimplifiedAndTraditional: std_s2t
   # RIME 重新部署时，是否覆盖词库文件
   # 如果使用自造词，需要改为 false, 否则部署时会覆盖键盘自造词文件
   overrideDictFiles: false
