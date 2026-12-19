@@ -23,7 +23,20 @@ patch:
       - "xform/-/ /"
       - "xform/〕〔/｜/"
   engine/filters/@before 12: simplifier@chaifen_full
-  # 拼音提示：默认关闭；需要时用 Ctrl+. 临时开启，原功能保留。
+  # 拼音提示：默认关闭；需要时用 Ctrl+. 临时开启。
   switches/@8/reset: 0
+  # 读音提示范围：多字候选每字只显示第一个读音，避免联想词注释过长。
+  pinyinhint/opencc_config: moran_pinyinhint_compact.json
+  pinyinhint/tips: all
+  # 单字候选再显示该字全部读音；多字候选继承上面的精简结果。
+  pinyinhint_full:
+    option_name: pinyinhint
+    opencc_config: moran_pinyinhint.json
+    tips: char
+    show_in_comment: true
+    comment_format:
+      - "xform/-/ /"
+      - "xform/〕〔/｜/"
+  engine/filters/@before 14: simplifier@pinyinhint_full
   # 通用字符集仅显示简化字；切换“增广”仍是手动行为。
   moran/charset: simp

@@ -1,0 +1,19 @@
+{
+  "name": "pinyinhint_compact",
+  "segmentation": {
+    "type": "mmseg",
+    "dict": {
+      "type": "ocd2",
+      "file": "moran_pinyinhint_compact.ocd2"
+    }
+  },
+  "conversion_chain": [{
+    "dict": {
+      "type": "group",
+      "dicts": [{
+        "type": "ocd2",
+        "file": "moran_pinyinhint_compact.ocd2"
+      }]
+    }
+  }]
+}
